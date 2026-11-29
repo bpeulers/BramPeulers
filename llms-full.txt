@@ -463,67 +463,46 @@ With moving images, playful graphic elements and an energetic look & feel, we be
 
 URL: https://www.brampeulers.com/en/articles/prototype-figma-ai/
 
-For many UX designers, a clickable Figma prototype is the standard. For most flows it works fine. But as soon as a design revolves around data, interaction and scenarios, you hit its limits. A chart that changes when you switch from day to month, numbers that add up, a screen that responds to what the user does: in Figma you build that with dozens of separate frames, and it still doesn’t feel real. In this article I show how I turn a Figma design into a working prototype with AI (Claude), and how you then test it with real customers. As an example I use the prototype I made for the Essent energy app.
+As a UX designer you’ve probably been making clickable prototypes in Figma for years. For most flows that works fine. But as soon as a design revolves around data and interaction, you hit its limits. In this article I show how I turn a Figma design into a working prototype with AI (Claude), and how you then test it with real customers. As an example I use the prototype I made for the Essent app.
 
-### The context: energy insight in the Essent app
-At Essent I work on the I Use customer journey: the environment where customers see their energy consumption and generation. Think of live consumption via the smart meter, electricity per hour, day, month and year, solar power, feed-in and self-consumption. Exactly the kind of information that quickly becomes complex. Customers need to understand at a glance what they use, what their solar panels generate and what that means.
-I first designed the screens in Figma, using components from the design system. But to test whether customers really understand the charts and terms, I wanted a prototype that behaves like the real app: tabs that work, data that moves along and details you can open. I built that prototype with Claude. See the Essent case for more background.
+### The context: energy insight at Essent
+At Essent I work on the I Use customer journey. That’s where customers see their consumption and generation: live usage via the smart meter, electricity per hour, day, month and year, solar power and feed-in. All information that quickly becomes complex. I first designed the screens in Figma, using components from the design system. But to test whether customers really understand the charts and terms, I wanted a prototype that behaves like the real app. See the Essent case here.
 
 ### Why not just Figma?
-Figma remains my design tool. That’s where I work out the structure, hierarchy and visual details. But a Figma prototype is essentially a series of images with hotspots. For a usability test with data-heavy screens, that creates three problems:
-- It doesn’t feel real. Participants quickly notice they can only click in one place. They start looking for the ‘right’ button instead of behaving naturally.
-- Data is static. If you switch from day to month, every combination has to exist as a separate frame. One inconsistent value and the story falls apart.
-- Variants are expensive. Want to compare two ways of visualising something? You double the work.
-With AI you can turn the same design into a prototype in real code in a short time, running in the browser or on a phone.
+Figma remains my design tool. That’s where I work out the structure and the details. But a Figma prototype is essentially a series of images with clickable areas. Test participants quickly notice they can only click in one place. The data is static too: switch from day to month and every combination has to exist as a separate screen. And comparing two variants doubles the work. With AI you can turn the same design into a prototype in real code in a short time, running in the browser or on a phone.
 
-### The step-by-step plan
+### An AI prototype in 6 steps
 
-### Step 1: Start with the research question
-Before you build anything: what do you want to learn? For the Essent prototype the questions included: do customers understand the difference between consumption, feed-in and self-consumption? And can they find their way between live, hour, day, month and year on their own? The research question determines what the prototype must be able to do. Leave out everything that doesn’t contribute to it.
+Step 1: Start with the research question
+What do you want to learn? At Essent I wanted to know whether customers understand the terms and find their own way between the different periods. The research question determines what the prototype must be able to do. Leave out everything that doesn’t contribute to it.
 
-### Step 2: Design the foundation in Figma
-Work out the key screens and flow in Figma, using the components from the design system. Make sure the most important states are there: the default view, a detail view and any empty or error states. This remains the source of truth for the design. AI doesn’t replace this part; it builds on it.
+Step 2: Design the foundation in Figma
+Work out the key screens in Figma, using the components from the design system. This remains the basis of the design. AI doesn’t replace this part; it builds on it.
 
-### Step 3: Prepare the handover
-The better your input, the better the result. I give Claude:
-- screenshots or exports of the Figma frames;
-- the basics of the design system: colours, typography, spacing and the key components;
-- a description of the behaviour: what happens when you tap a tab, what opens a detail, which way it scrolls;
-- realistic but made-up data. Never use real customer data in a prompt.
+Step 3: Prepare the handover
+The better your input, the better the result. Give the AI screenshots of your design, the colours and typefaces from the design system, a description of what should happen when you tap something, and realistic made-up data.
+Tip! Never use real customer data in a prompt.
 
-### Step 4: Build the prototype with Claude
-Ask Claude to build the first screen as a single working file, for example in HTML or React, at phone size. Describe exactly what needs to work. For example: “Rebuild this electricity screen. The tabs Live, Hour, Day, Month and Year switch the chart. For each period show solar consumption, grid consumption and feed-in, and calculate self-consumption from those values.” Let the data come from a single source, so all numbers add up on every screen.
+Step 4: Build the prototype
+Ask Claude to rebuild the first screen as a single working file at phone size. Describe exactly what needs to work, for example: “Rebuild this electricity screen. The tabs Live, Hour, Day, Month and Year switch the chart. Let all numbers come from one data source so they add up everywhere.”
 
 The working prototype for the Essent app (concept).
-### Step 5: Iterate in small steps
-Put the result next to your Figma design and steer with concrete remarks: “the chart bars are too narrow”, “only use the primary colour for the selected period”. Small, specific requests work better than one big one. This is also the moment to create variants, for example two ways of showing feed-in, so you can compare them in the test.
+Step 5: Improve in small steps
+Put the result next to your Figma design and steer with concrete remarks, such as “the bars are too narrow”. Small requests work better than one big one. This is also the moment to create variants you want to compare in the test.
 
-### Step 6: Make it test-ready
-Put the prototype on a shareable link so participants can open it on their own phone. Check the states you need in the test, add a way to return to the starting point, and walk through the whole scenario yourself a few times. Let a colleague try it before the first customer sees it.
+Step 6: Make it test-ready
+Put the prototype on a link participants can open on their own phone. Add a way to return to the start and walk through the scenario yourself a few times.
 
 ### Testing with real customers
-A prototype only becomes valuable when you test it with the people you design for. This is how I approach a usability study:
-- Recruit the right participants. For an energy app that means, for example, customers with and without solar panels. Five to eight participants per round is usually enough to find the biggest problems.
-- Write tasks, not instructions. Not “tap Month”, but “How much electricity did you feed back last month?” That shows whether people find their own way.
-- Let them think aloud. Ask participants to say what they see, expect and understand. With terms like self-consumption you immediately hear where things go wrong.
-- Observe and measure. Note whether a task succeeds, how long it takes and where people hesitate. Afterwards, ask how confident they are about their answer.
-- Analyse and adjust. Cluster the findings, prioritise by impact and update the prototype. With AI an updated version is often ready the same day, so you can plan a second round quickly.
-Share the results with the team and decision-makers, ideally with short clips from the sessions. Nothing is as convincing as a customer hesitating out loud over a chart.
+A prototype only becomes valuable when you test it with the people you design for. Recruit five to eight participants from your target group; for an energy app, for example, customers with and without solar panels. Give them tasks instead of instructions: not “tap Month”, but “How much electricity did you feed back last month?”. Let them think aloud and note where they hesitate. With AI you can often update the prototype the same day, so you can plan a second round quickly. Also read how to get the most out of a usability test.
 
-### The benefits
-- More realistic testing. Participants behave more naturally in a prototype that actually responds, so the insights are more reliable.
-- Faster iteration. A change or variant takes hours instead of days.
-- Better conversations with developers. A working prototype shows how something should behave, not just how it looks.
-- Buy-in from decision-makers. Stakeholders can try the prototype on their own phone. That makes choices more concrete.
-
-### What to watch out for
-- It’s still a prototype. The code is meant for learning, not for launching. Development builds the real version.
-- Guard the design. AI sometimes fills in gaps on its own. Always compare with Figma and the design system.
-- No real customer data. Work with made-up but realistic data, and follow your organisation’s agreements on AI use.
-- The designer stays in charge. AI speeds up the making, but the choices about what you test and what you do with it remain yours.
+### What does it bring?
+Participants behave more naturally in a prototype that actually responds, so the insights are more reliable. Changes take hours instead of days. And developers and stakeholders immediately see how something should work, not just how it looks. Keep in mind: it’s still a prototype for learning, not for launching. And the choices about what you test and what you do with it remain yours as the designer.
 
 ### In conclusion
-Figma and AI aren’t competitors but a strong combination. In Figma you think up and refine the design; with AI you make it real enough to test in a short time. That gets you from idea to tested prototype faster, with insights from real customers instead of assumptions.
+Figma and AI aren’t competitors but a strong combination. In Figma you think up the design; with AI you make it real enough to test. That gets you from idea to tested prototype faster, with insights from real customers instead of assumptions.
+
+### Need help?
 Want to apply this in your team too? Feel free to get in touch.
 
 
@@ -531,233 +510,202 @@ Want to apply this in your team too? Feel free to get in touch.
 
 URL: https://www.brampeulers.com/en/articles/prompts-figma-prototype/
 
-In my article on AI prototypes I described how to get from a Figma design to a working prototype. The question I get most often since: what exactly do you type? In this article I share five prompts I use again and again, and why they work. I use them with Claude, but the principle works in any good AI assistant.
+In my article on AI prototypes I described how to get from a Figma design to a working prototype. But what exactly do you type? In this article I share five prompts I use again and again, and why they work.
 
-### 1. Setting up the foundation
-“Here are three screens from my Figma design for a mobile app. Rebuild the first screen as a single HTML file, 390 pixels wide. Use these colours, this typeface and this spacing: […]. Stick to the design as closely as possible and don’t invent extra elements.”
-Why it works: you give context (what it is), constraints (size, one file) and the building blocks from the design system. The last sentence stops the AI from filling in the gaps creatively.
+### Prompt 1: Setting up the foundation
+“Rebuild the first screen of my Figma design as a single HTML file, 390 pixels wide. Use these colours, this typeface and this spacing. Stick to the design as closely as possible and don’t invent extra elements.”
+You give context, constraints and the building blocks from the design system. The last sentence stops the AI from filling in gaps creatively.
 
-### 2. Adding behaviour
-“Make the tabs at the top work. On tap, the content below switches without reloading the page. The active tab gets the primary colour. Add a short 200-millisecond transition.”
-Always describe behaviour as cause and effect: when the user does X, Y happens. The more concrete, the less back-and-forth.
+### Prompt 2: Adding behaviour
+“Make the tabs at the top work. On tap, the content below switches. The active tab gets the primary colour.”
+Always describe behaviour as cause and effect: when the user does this, that happens. The more concrete, the less back-and-forth.
 
-### 3. Realistic data
-“Create one data source with made-up but realistic values for thirty days. All screens take their numbers from it, so totals and details always add up.”
-This is the prompt that makes the biggest difference compared to a Figma prototype. Test participants drop out quickly when numbers don’t add up. Never use real customer data.
+### Prompt 3: Realistic data
+“Create one data source with made-up but realistic values for thirty days. All screens take their numbers from it.”
+This is the prompt that makes the biggest difference compared to a Figma prototype. Test participants drop out quickly when numbers don’t add up.
 
-### 4. Variants for the test
-“Create a second version of this screen in which the chart is replaced by three large numbers with a short explanation. Add a hidden switch so I can toggle between version A and B during the test.”
+### Prompt 4: Variants for the test
+“Create a second version of this screen in which the chart is replaced by three large numbers. Add a hidden switch to toggle between version A and B.”
 That lets you test two directions in one session without managing two prototypes.
 
-### 5. Making it test-ready
-“Add a reset button that returns everything to the starting state, and make sure the prototype works well on a phone without zooming. Check that all buttons are large enough to hit with a thumb.”
-After each session you want to return to the start with one tap. Small details, but they prevent hassle during the test.
+### Prompt 5: Making it test-ready
+“Add a reset button that returns everything to the start, and make sure all buttons are large enough to hit with a thumb.”
+After every session you want to return to the start with one tap. A small detail, but it prevents hassle during the test.
 
 ### Tips for better prompting
-- One thing at a time. Small, specific requests give better results than one long list.
-- Show what’s wrong. A screenshot with “the spacing here is too large” works better than a long description.
-- Lock in what’s right. Say explicitly which parts must not change any more.
-- Keep comparing with Figma. The design remains the source of truth.
-Want to practise this with your team? Feel free to get in touch.
+- Ask one thing at a time.
+- Use a screenshot to show what’s wrong.
+- Say explicitly which parts must not change any more.
+- Keep comparing with your Figma design.
+
+### In conclusion
+Good prompting is really the same as writing a good brief: clear, concrete and step by step. Want to practise this with your team? Feel free to get in touch.
 
 
 ## Article: Designing AI features: trust, explanation and control
 
 URL: https://www.brampeulers.com/en/articles/ai-functies-ontwerpen/
 
-More and more digital products are getting AI features: smart suggestions, automatic summaries, predictions. Technically a lot is possible, but whether users benefit depends on the design. An AI feature that nobody understands or trusts gets ignored. In this article I share three principles I use to design AI features.
+More and more digital products are getting AI features, such as smart suggestions, summaries and predictions. Technically a lot is possible, but whether users benefit depends on the design. An AI feature nobody understands or trusts simply gets ignored. In this article I explain the three principles I use to design AI features.
 
-### Why AI needs a different kind of design
-Regular software does the same thing predictably. AI doesn’t: the outcome can differ each time and is sometimes simply wrong. That calls for a different kind of design. You don’t just design the moment it goes well, but especially the doubt, the error and the correction.
+### Why is AI different?
+Regular software predictably does the same thing every time. AI doesn’t: the outcome can differ each time and is sometimes simply wrong. So you don’t just design the moment it goes well, but especially the doubt, the error and the correction.
 
 ### Principle 1: Trust has to be earned
-Users only trust an AI feature when it’s right often enough and honest about what it doesn’t know. So design:
-- Expectations up front. Explain what the feature can and can’t do, in plain language.
-- Visible certainty. Show when a prediction is uncertain, for example with “probably” or a range instead of one exact number.
-- Small steps. Start with suggestions the user confirms before letting things happen automatically.
+Users only trust an AI feature when it’s right often enough and honest about what it doesn’t know. So explain up front what the feature can and can’t do. Show when a prediction is uncertain, for example with “probably” instead of one exact number. And start with suggestions the user confirms before letting things happen automatically.
 
 ### Principle 2: Explain why
-A suggestion without a reason feels like a guess. A short explanation makes the difference: “We expect your consumption to be higher this month because it’s colder than last year.” Keep the explanation short and relevant to the decision the user needs to make. Technical details about the model are rarely needed.
+A suggestion without a reason feels like a guess. A short explanation makes the difference, for example: “We expect your consumption to be higher this month because it’s colder than last year.” Keep it short and relevant. Technical details about the model are rarely needed.
 
 ### Principle 3: The user stays in control
-People must always be able to intervene. So design:
-- a clear way to adjust or reject a suggestion;
-- an undo for everything that happens automatically;
-- an easy way to give feedback when something is wrong;
-- always an alternative without AI, such as filling things in yourself or contacting an employee.
+People must always be able to intervene. Provide a clear way to adjust or reject a suggestion, an undo button and an easy way to give feedback. And always offer an alternative without AI.
 
-### Design the error
-A good AI feature falls back gracefully when things go wrong. Ask yourself for every screen: what does the user see when the AI has no answer, gives a wrong answer or is slow? Those moments decide whether someone keeps using the feature.
+Tip! For every screen, ask yourself what the user sees when the AI has no answer, gives a wrong answer or is slow. Those moments decide whether someone keeps using the feature.
 
 ### Test with real users
-You can’t design trust from behind your desk. Build a working prototype with realistic good and bad outcomes and watch how people react. Afterwards, ask how confident they felt and whether they would follow the suggestion.
+You can’t design trust from behind your desk. Build a working prototype with good and bad outcomes and watch how people react.
 
 ### In conclusion
-Designing AI features is less about the technology and more about the conversation with the user: what does the system know, how sure is it and what can you do yourself? Want to discuss this for your product? Feel free to get in touch.
+Designing AI features is less about the technology and more about the conversation with the user: what does the system know, how sure is it and what can you do yourself? Want to discuss this? Feel free to get in touch.
 
 
 ## Article: When an AI prototype is not the best choice
 
 URL: https://www.brampeulers.com/en/articles/wanneer-geen-ai-prototype/
 
-I’m enthusiastic about prototypes built with AI. They’re fast, realistic and ideal for testing with real customers. But they’re not always the best choice. An honest piece about when you’re better off doing something else.
+I’m enthusiastic about prototypes built with AI. They’re fast, realistic and ideal for testing with real customers. But they’re not always the best choice. In this article I list when you’re better off doing something else.
 
-### 1. When the problem isn’t clear yet
-A working prototype quickly feels like a solution. If the team doesn’t yet know which problem you’re solving or for whom, a polished prototype draws attention to details like colours and buttons. Start with a workshop, paper sketches or a simple flow on a whiteboard. Speed only helps once you’re heading in the right direction.
+### When the problem isn’t clear yet
+A working prototype quickly feels like a solution. If the team doesn’t yet know which problem you’re solving or for whom, a polished prototype draws attention to details like colours and buttons. Start with a workshop or paper sketches instead.
 
-### 2. When you want to test the big picture
-If you want to know whether people understand the structure or the concept, a simple wireframe or a few loose screens is often enough. The more real something looks, the more people react to the finish rather than the idea.
+### When you want to test the big picture
+If you want to know whether people understand the structure or concept, a simple wireframe is often enough. The more real something looks, the more people react to the finish rather than the idea.
 
-### 3. When the flow is simple and linear
-For a three-step form or a simple click path, a Figma prototype is fine and quicker to make. An AI prototype pays off mainly with data, interaction and scenarios that would require many separate screens in Figma.
+### When the flow is simple
+For a three-step form, a Figma prototype is fine and quicker to make. An AI prototype pays off mainly with data, interaction and scenarios that require many separate screens in Figma.
 
-### 4. When it raises expectations you can’t meet
-A prototype that looks perfect and works smoothly can give stakeholders the impression that the product is almost finished. Always make clear that it’s a prototype for learning, not for launching.
+### When it raises the wrong expectations
+A prototype that looks perfect and works smoothly can give stakeholders the impression the product is almost finished. So always make clear it’s a prototype for learning.
 
-### 5. When sensitive data is involved
-If you can’t test the scenario without real customer or company data, or your organisation’s policies don’t allow AI tools? Then a prototype with dummy data in Figma or a secure internal environment is the better choice.
+### When sensitive data is involved
+If you can’t test the scenario without real customer data, or your organisation’s agreements don’t allow AI tools, a prototype with made-up data in Figma is the better choice.
 
-### 6. When you already know what to build
-If the concept has already been tested and chosen, an extra prototype is often duplicate work. Go straight to the real implementation with development and continue testing there.
-
-### The right form for the right question
-The rule of thumb: choose the lightest form that can answer your research question.
-- Do we understand the problem? Workshop, sketches.
-- Is the structure right? Wireframes, simple click model.
-- Do people understand the details and interaction? Figma prototype or AI prototype.
+### Choose the lightest form
+My rule of thumb: choose the lightest form that can answer your research question.
+- Do we understand the problem? Workshop or sketches.
+- Is the structure right? Wireframes.
+- Do people understand the details? Figma prototype.
 - Does it work with real data and scenarios? AI prototype.
-Not sure which form fits your question? Let’s talk.
+
+### In conclusion
+An AI prototype is a powerful tool, not a goal in itself. Not sure which form fits your question? Feel free to get in touch.
 
 
 ## Article: Usability testing with 8 customers: getting the most out of it
 
 URL: https://www.brampeulers.com/en/articles/usability-testen-8-klanten/
 
-You don’t need to talk to hundreds of people to discover where your design goes wrong. Eight customers get you a long way: you find the biggest problems, see patterns recur and have enough room to compare two target groups or two variants. This is how I approach such a test.
+You don’t need to talk to hundreds of people to discover where your design goes wrong. Eight customers get you a long way. In this article I explain step by step how I approach such a usability test.
 
 ### Why eight?
-With five participants you already see most usability problems. With eight you get some extra certainty and can, for example, talk to four people from one target group and four from another. For an energy app, think of customers with and without solar panels. More participants in one round mostly gives repetition. Better: test with eight, improve and test again.
+With five participants you already see most problems. With eight you get some extra certainty and can, for example, talk to four people from one target group and four from another, such as customers with and without solar panels. More participants in one round mostly gives repetition. Better: test, improve and test again.
 
-### Preparation
-- Define your research questions. What do you want to know afterwards? Two to four questions is enough.
-- Recruit the right people. Real customers or people from your target group, not colleagues. Spread them across age, experience and situation.
-- Write tasks, not instructions. Not “tap Invoices”, but “You want to know how much you paid last month. How do you find that?”
-- Test your test. Do a pilot session with a colleague to weed out unclear tasks and technical issues.
+### A usability test in 5 steps
 
-### During the session
-- Put people at ease. Explain that you’re testing the design, not them. There are no mistakes.
-- Let them think aloud. Ask participants to say what they see, look for and expect.
-- Don’t help. If someone gets stuck, ask “what would you do now?” instead of giving the answer.
-- Probe. “What do you mean by difficult?” often yields the most valuable insights.
-- Close with reflection. How sure were they? What stood out? What would they miss?
-Let a colleague observe and take notes, so you can focus on the conversation. Record the sessions if the participant consents.
+Step 1: Define your research questions
+What do you want to know afterwards? Two to four questions is enough.
 
-### What you measure
+Step 2: Recruit the right participants
+Choose real customers or people from your target group, not colleagues. Spread them across age, experience and situation.
+
+Step 3: Write tasks, not instructions
+Not “tap Invoices”, but “You want to know how much you paid last month. How do you find that?”
+Tip! Do a pilot session with a colleague first to weed out unclear tasks.
+
+Step 4: Run the sessions
+Put people at ease: you’re testing the design, not them. Let them think aloud and don’t help when they get stuck. Ask “what would you do now?” instead. Let a colleague observe and take notes.
+
+Step 5: Analyse and improve
+List all observations, group them by theme and count how often something occurs. Look at what stops people from reaching their goal and link every problem to a concrete improvement.
+
+### What do you measure?
 - Does the task succeed: independently, with difficulty or not at all?
-- How long does it take, and where do people hesitate?
+- Where do people hesitate?
 - Do they understand the terms and numbers?
 - How confident are they about their answer?
 
-### After the test
-List all observations, group them by theme and count how often something occurs. Prioritise by impact: what stops people from reaching their goal? Link every problem to a concrete improvement. With an AI prototype you process those improvements quickly, so a second round can happen within a few days.
-
 ### In conclusion
-Eight conversations with real customers yield more than weeks of debate about assumptions. Want to set up a usability test for your product? Feel free to get in touch.
+Eight conversations with real customers yield more than weeks of debate about assumptions. With an AI prototype you process improvements quickly too. Want to set up a usability test? Feel free to get in touch.
 
 
 ## Article: From test insight to decision: getting decision-makers on board
 
 URL: https://www.brampeulers.com/en/articles/van-testinzicht-naar-besluit/
 
-You’ve run a good usability test, the insights are clear and the team is enthusiastic. And then? Too often research ends up in a report nobody reads. Research only matters when it leads to a decision. This is how I make sure decision-makers come along.
+You’ve run a good usability test, the insights are clear and the team is enthusiastic. And then? Too often research ends up in a report nobody reads. In this article I share how I make sure decision-makers come along.
 
 ### Involve decision-makers from the start
-The best way to build support is to involve decision-makers before anything is tested. Draft the research questions together: what do we need to know to make a decision? Invite them to watch one or two sessions. Anyone who has seen a customer struggle doesn’t need convincing any more.
+The best way to build support is to involve decision-makers before anything is tested. Draft the research questions together and invite them to watch a session. Anyone who has seen a customer struggle doesn’t need convincing any more.
 
-### Start with the decision, not the method
-Decision-makers want to know what to do, not how you set up the research. So start with the conclusion and the advice, for example: “Choose variant B. Seven out of eight customers understood their consumption right away; with variant A it was half.” The supporting evidence comes after.
+### Start with the decision
+Decision-makers want to know what to do, not how you set up the research. So start with the conclusion and the advice, for example: “Choose variant B. Seven out of eight customers understood their consumption right away.” The supporting evidence comes after.
 
 ### Let the customer speak
-A short video of a customer hesitating out loud convinces more than ten slides of charts. Pick two or three clips of no more than thirty seconds that show the key insight. Quotes work well too, as long as you keep them anonymous.
+A short video of a customer hesitating out loud convinces more than ten slides full of charts. Pick two or three clips that show the key insight.
 
-### Make it concrete and prioritise
-- Stick to the key findings. Three to five is enough; the rest goes in the appendix.
-- Link each finding to an action. What do we change, who does it and when?
-- Make the impact visible. What does doing nothing cost? Think of customer contact, drop-off or wrong expectations.
-- Be honest about uncertainty. Eight participants isn’t statistics. Say what you know for sure and what you still want to test.
+### Keep it concrete
+Stick to three to five key findings and link each one to an action: what do we change, who does it and when? Be honest about what you don’t know for sure yet, too. Eight participants isn’t statistics.
 
-### Choose the right moment and format
-You don’t make a decision by email. Plan a short session of thirty to sixty minutes with the people who need to decide. Show the prototype, play the clips and close with a concrete proposal. Facilitate the discussion towards a choice and record it.
-
-### Keep the next step small
-Big changes trigger resistance. So propose a small first step that shows results quickly, such as one improved screen you test again. Success there makes the next step easier.
+Tip! You don’t make a decision by email. Plan a short session with the people who need to decide, show the prototype and close with a concrete proposal.
 
 ### In conclusion
-Good research only changes something when it leads to a shared decision. Besides research skills, that takes direction: the right people, the right moment and a clear proposal. Want help turning insights into decisions? Feel free to get in touch.
+Good research only changes something when it leads to a shared decision. Besides research, that takes direction: the right people, the right moment and a clear proposal. Want help turning insights into decisions? Feel free to get in touch.
 
 
 ## Article: Working within an existing design system as a freelancer
 
 URL: https://www.brampeulers.com/en/articles/design-system-als-freelancer/
 
-As a freelance product designer I regularly join organisations that have their own design system. That’s a big advantage: many choices have already been made and you can get going quickly. But it also asks something of you. In this article I share how I become productive fast, stay consistent and still add something.
+As a freelance product designer I regularly join organisations with their own design system. That’s a big advantage: many choices have already been made and you can get going quickly. But it also asks something of you. In this article I share how I become productive fast.
 
-### Week 1: learning how the system thinks
-A design system is more than a component library. It reflects the team’s choices. So I start with:
-- Reading the documentation. Not just what exists, but why: principles, accessibility, writing guidelines.
-- Studying existing screens. How are components used in practice, and where does it deviate?
-- Meeting the owners. Who maintains the system, how do you propose a change and how often are there updates?
-- Learning the structure in Figma. How are variables, variants and tokens set up?
+### Learn how the system thinks
+A design system is more than a component library. So in the first week I read the documentation, study existing screens and meet the owners of the system. That way I learn not just what exists, but also why.
 
-### Use what’s there before making something new
-It’s tempting to design your own solution. But every new component makes the system more complex. So look first: is there already something that solves the problem, perhaps with a small tweak? Only if not do you design something new, and then in the style of the system.
+### Use what’s already there
+It’s tempting to design your own solution. But every new component makes the system more complex. So first look for something that already solves the problem, perhaps with a small tweak.
 
-### New components: design them for everyone
-If something new really is needed, design it so other teams can use it too. Think of all states (default, hover, active, disabled, error), different screen sizes and accessibility. Align it with the design system owners so it earns a place in the system instead of staying a one-off.
+### Design new components for everyone
+Is something new really needed? Then design it so other teams can use it too, with all states and attention to accessibility. Align it with the owners so it earns a permanent place in the system.
 
-### Staying consistent under time pressure
-- Always work with the components and styles from the library, never with detached copies.
-- Use the fixed spacing and colour variables, even when it “just needs to be quick”.
-- Have your work reviewed regularly by someone from the design system team.
+Tip! Always work with the components and styles from the library, even when it “just needs to be quick”.
 
-### Adding value as an outsider
-As a freelancer you look with fresh eyes. You see more quickly where components fall short, where documentation is unclear or where teams build their own workarounds. Share those observations constructively. That way you help not only your own project but the system as a whole.
+### Look with fresh eyes
+As a freelancer you notice more quickly where components fall short or documentation is unclear. Share those observations. That way you help not just your own project but the system as a whole.
 
-### Handing over when you leave
-An assignment ends; the system remains. Make sure everything you added is well documented and has an owner. That keeps your work valuable after you’ve gone.
-Read more about design systems in The benefits of a design system. Looking for a designer who gets up to speed fast? Feel free to get in touch.
+### In conclusion
+An assignment ends; the system remains. So make sure everything you add is well documented. Read more about design systems in The benefits of a design system. Looking for a designer who gets up to speed fast? Feel free to get in touch.
 
 
 ## Article: Multi-brand design: one flow, different identities
 
 URL: https://www.brampeulers.com/en/articles/multi-brand-design/
 
-More and more organisations have several brands under one roof. Each brand has its own look and its own customers, but behind the scenes the processes are often very similar. So why design and build the same flow again for every brand? At Achmea I work on exactly that question: one generic claims flow for Centraal Beheer, Interpolis and FBTO, on the web and in the native apps. See the Achmea case for more background.
+More and more organisations have several brands under one roof. Each brand has its own look, but behind the scenes the processes are often very similar. So why design the same flow again for every brand? At Achmea I work on exactly that question: one claims flow for Centraal Beheer, Interpolis and FBTO, on the web and in the apps. See the Achmea case here.
 
-### The promise of multi-brand
-- Efficiency. Design, build and maintain once instead of three times.
-- Quality. Every improvement benefits all brands.
-- Consistency. Customers get the same well-tested experience everywhere.
-
-### The challenge: one flow, multiple identities
-Brands want to stay recognisable. A customer of one brand shouldn’t feel they’ve landed at another. The trick is to separate what can be shared from what must stay brand-specific.
+### What does it bring?
+You design, build and maintain once instead of three times. An improvement benefits all brands straight away. And customers get the same well-tested experience everywhere.
 
 ### What do you share, and what not?
-Shared: the structure of the flow, the order of the steps, the logic, the components and the way of validating.
-Per brand: colours, typography, imagery, icons, tone of voice and sometimes specific texts or products.
-Technically you handle this with design tokens: variables for colour, typeface, spacing and corner radius that get a different value per brand. In Figma you work with variables and modes, so one click shows how a screen looks in each brand.
+The trick is to separate what can be shared from what must stay per brand. Shared are the structure of the flow, the order of the steps and the components. Per brand, colours, typography, imagery and tone of voice differ.
+Technically you handle this with design tokens: variables for colour, typeface and spacing that get a different value per brand. In Figma, one click then shows how a screen looks in each brand.
 
-### Designing for the exceptions
-Brands differ not only in look, but sometimes also in products and terms. Map those differences early. Design the flow so steps or fields can be switched on or off per brand without changing the foundation. The fewer exceptions the better, but don’t deny them.
+### Account for exceptions
+Brands sometimes also differ in products and terms. Map those differences early and design the flow so steps can be switched on or off per brand without changing the foundation.
 
-### Web and app
-A flow that has to work on the web and in native apps needs extra attention. Design the steps platform-independently and then translate them into each platform’s patterns. Align early with the developers of all channels, so you don’t have to fix things afterwards.
-
-### Test with customers of each brand
-A flow that works for one brand doesn’t automatically work for another. Customers differ in expectations and knowledge. So test with a mix of customers from all brands and watch where the tone of voice or explanation needs to differ.
+Tip! Test with customers of every brand. A flow that works for one brand doesn’t automatically work for another.
 
 ### In conclusion
-Multi-brand design is about the balance between efficiency and recognisability. With a clear separation between the shared foundation and the brand-specific layer, and good agreements with everyone involved, you build one solution that feels like its own for every brand. Working on multiple brands too? Let’s talk.
+Multi-brand design is about balancing efficiency and recognisability. With a clear separation between the shared foundation and the brand-specific layer, you build one solution that feels like its own for every brand. Working on multiple brands too? Feel free to get in touch.
 
 
 ## Article: The handover to development: avoiding surprises
@@ -766,31 +714,24 @@ URL: https://www.brampeulers.com/en/articles/overdracht-naar-development/
 
 Your design has been tested, approved and is ready. Then the build starts, and a few weeks later you see something that doesn’t quite look as intended. Familiar? The handover to development is one of the moments where things most often go wrong. Fortunately, much of it can be prevented.
 
-### Handover isn’t a moment, it’s a process
-The biggest mistake is throwing the design “over the wall” only at the end. Involve developers early: let them think along about feasibility, share sketches and prototypes and discuss technical constraints before the design is fixed. The more they’ve contributed, the less needs explaining.
+### Start early
+The biggest mistake is throwing the design over the wall only at the end. Involve developers early: let them think along about feasibility and discuss technical constraints before the design is fixed.
 
-### What a good handover contains
-- All states. Not just the nice screen, but also loading, empty, error, long texts and exceptions.
-- Behaviour and interaction. What happens on a tap, a swipe or an error? A working prototype shows this better than a description.
-- Responsiveness. How does the screen behave at small, medium and large sizes?
-- Design system components. Refer to existing components instead of specifying everything again.
-- Texts and content. Final copy, including error messages and empty states.
-- Accessibility. Order, screen-reader labels, contrast and focus.
+### What should be included?
+- All states: loading, empty, error and long texts.
+- The behaviour: what happens on a tap or an error?
+- How the screen behaves at different sizes.
+- References to components from the design system.
+- Final copy, including error messages.
+- Accessibility: order, labels and contrast.
 
-### Make the Figma file readable
-A messy file leads to mistakes. Put the final screens on a separate page, use clear names, group by flow and mark what’s ready for development. Use components and variables instead of loose layers, so Dev Mode shows the right values.
+### Make your Figma file readable
+A messy file leads to mistakes. Put the final screens on a separate page, use clear names and mark what’s ready for development.
 
-### Walk through it together
-Plan a short walkthrough with the developers who will build it. Go through the flow, discuss the tricky parts and answer questions right away. Half an hour together prevents days of misunderstandings.
+Tip! Plan a short walkthrough with the developers who will build it. Half an hour together prevents days of misunderstandings.
 
-### Stay involved during the build
-- Be available for questions, ideally in the same channel as the team.
-- Review what’s been built along the way, not only at the end.
-- Accept that there’s sometimes a better technical solution, and think along.
-- Record deviations and decisions so design and code stay in sync.
-
-### Check before going live
-Do a design review on a test environment: does it work on different devices, do all states work and is it accessible? Make a short list of points, prioritised by impact, and discuss it together.
+### Stay involved
+Be available for questions and review what’s been built along the way, not only at the end. Sometimes there’s a better technical solution. Then think along and record the decision.
 
 ### In conclusion
 A good handover starts early and only ends at go-live. Designers and developers who work together build better products in less time. Want to improve this process in your team? Feel free to get in touch.

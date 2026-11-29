@@ -110,14 +110,12 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer én prototyper.','Ik ontwerp zelf en maak','ideeën <span class="grad">razendsnel</span> tastbaar.'])}</h1>
- <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers op een houten brug in het bos')}</div></section>
-<section class="wrap split solo">
- <div class="prose rv"><p>Ik ben Bram Peulers, freelance product designer en eigenaar van De Merkenstudio. Al ruim tien jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
+ <div class="prose aprose rv"><p>Ik ben Bram Peulers, freelance product designer en eigenaar van De Merkenstudio. Al ruim tien jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
  <p>Mijn kracht zit in de combinatie. Ik ontwerp het zelf, tot in detail, én ik leid teams en beslissers door het proces, van eerste brainstorm tot besluit. Met AI maak ik razendsnel tastbaar wat er op tafel ligt. Geen weken wachten op een ontwerp, maar binnen dezelfde week een prototype om op te reageren. Die combinatie van maker en regisseur is nog vrij zeldzaam.</p>
  <p>Door de jaren heen heb ik gewerkt in sectoren waar veel op het spel staat en processen complex zijn: energie, finance, verzekeringen, zorg, e-commerce, retail en overheid. Ik weet hoe gereguleerde organisaties werken, hoe je ontwerpt rond bestaande systemen en wat er nodig is om business, IT en klant op één lijn te krijgen. Die domeinkennis maakt dat ik snel ingewerkt ben en de juiste vragen stel, in elke nieuwe organisatie.</p>
  <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p>
  <a class="go" href="#contact" data-c="link"><i>↘</i>Vrijblijvend kennismaken</a></div>
-</section>
+ <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers op een houten brug in het bos')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers tijdens een ontwerpsessie" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
  <div><h2 class="h2">${L(['Ook voor','<span class="grad">lange</span> trajecten.'])}</h2></div>
@@ -280,14 +278,12 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer and prototyper.','I design hands-on and make','ideas tangible <span class="grad">at speed</span>.'])}</h1>
- <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers on a wooden bridge in the woods')}</div></section>
-<section class="wrap split solo">
- <div class="prose rv"><p>I’m Bram Peulers, freelance product designer and owner of De Merkenstudio. I’ve been designing apps, websites and digital environments for more than ten years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
+ <div class="prose aprose rv"><p>I’m Bram Peulers, freelance product designer and owner of De Merkenstudio. I’ve been designing apps, websites and digital environments for more than ten years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
  <p>My strength lies in the combination. I design it myself, down to the detail, and I guide teams and decision-makers through the process, from the first brainstorm to the final decision. With AI I make whatever is on the table tangible at speed. No waiting weeks for a design, but a prototype to react to within the same week. That combination of maker and director is still fairly rare.</p>
  <p>Over the years I have worked in sectors where a lot is at stake and processes are complex: energy, finance, insurance, healthcare, e-commerce, retail and government. I know how regulated organisations work, how to design around existing systems and what it takes to get business, IT and customer aligned. That domain knowledge means I get up to speed quickly and ask the right questions, in every new organisation.</p>
  <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p>
  <a class="go" href="#contact" data-c="link"><i>↘</i>Let’s get acquainted</a></div>
-</section>
+ <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers on a wooden bridge in the woods')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers during a design session" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
  <div><h2 class="h2">${L(['Also for','<span class="grad">long-term</span> engagements.'])}</h2></div>
