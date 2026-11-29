@@ -450,6 +450,14 @@ try{ if(window.Lenis&&!RM){ lenis=new Lenis({lerp:.1,smoothWheel:true}); } }catc
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const toTop=()=>{ if(lenis) lenis.scrollTo(0,{immediate:true,force:true}); window.scrollTo(0,0); };
 
+/* back to top */
+(()=>{ const b=document.getElementById('btt'); if(!b) return;
+  const upd=()=>{ const y=window.scrollY||document.documentElement.scrollTop; b.classList.toggle('on', y>window.innerHeight*.8); };
+  window.addEventListener('scroll',upd,{passive:true}); if(lenis) lenis.on('scroll',upd); upd();
+  b.addEventListener('click',()=>{ if(lenis) lenis.scrollTo(0,{duration:1.4}); else window.scrollTo({top:0,behavior:RM?'auto':'smooth'}); });
+  const lbl=()=>b.setAttribute('aria-label',LANG==='en'?'Back to top':'Terug naar boven'); lbl(); window.addEventListener('popstate',lbl);
+})();
+
 let io=null, pars=[], growEl=null, qTimer=null;
 function initPage(){
   if(io) io.disconnect();
