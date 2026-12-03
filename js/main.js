@@ -51,13 +51,13 @@ const V={
 home:()=>`
 <section class="hero">
   <h1 class="h1 split-in">${L(['Senior Product Designer.','Van strategie tot','<span class="grad">getest prototype</span>.'])}</h1>
+  <div class="hcta rv d2"><p>Beschikbaar vanaf 1 april 2027? Laten we kennismaken.</p><div class="hbtns"><a class="btn hbtn" href="#contact" data-c="link">Plan een kennismaking <span aria-hidden="true">→</span></a><a class="ulink" href="#portfolio">Bekijk mijn werk</a></div></div>
   <div class="facts">
     <p class="avail rv"><i aria-hidden="true"></i>Beschikbaar: 1 april 2027</p>
     <div class="rv d1"><span class="label">Rol</span>Product designer</div>
     <div class="rv d2"><span class="label">Aanpak</span>Onderzoek, ontwerp en testen met echte gebruikers</div>
     <div class="rv d3"><span class="label">Sectoren</span>Energie, finance, verzekeringen, zorg, e-commerce & retail</div>
     <div class="rv d4"><span class="label">Ervaring</span>15 jaar product design</div>
-    <a class="go rv d4" href="#portfolio" data-c="link"><i>↘</i>Bekijk mijn werk</a>
   </div>
   <div class="pic rv d2">${media('2408-brampeulers-portret','r45 pf',true,'Portret van Bram Peulers').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
 </section>
@@ -219,13 +219,13 @@ const V={
 home:()=>`
 <section class="hero">
   <h1 class="h1 split-in">${L(['Senior Product Designer.','From strategy to','<span class="grad">tested prototype</span>.'])}</h1>
+  <div class="hcta rv d2"><p>Available from 1 April 2027? Let’s get acquainted.</p><div class="hbtns"><a class="btn hbtn" href="#contact" data-c="link">Schedule an intro <span aria-hidden="true">→</span></a><a class="ulink" href="#portfolio">See my work</a></div></div>
   <div class="facts">
     <p class="avail rv"><i aria-hidden="true"></i>Available: 1 April 2027</p>
     <div class="rv d1"><span class="label">Role</span>Product designer</div>
     <div class="rv d2"><span class="label">Approach</span>Research, design and testing with real users</div>
     <div class="rv d3"><span class="label">Sectors</span>Energy, finance, insurance, healthcare, e-commerce & retail</div>
     <div class="rv d4"><span class="label">Experience</span>15 years of product design</div>
-    <a class="go rv d4" href="#portfolio" data-c="link"><i>↘</i>View my work</a>
   </div>
   <div class="pic rv d2">${media('2408-brampeulers-portret','r45 pf',true,'Portrait of Bram Peulers').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
 </section>
