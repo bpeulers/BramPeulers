@@ -523,3 +523,20 @@ html{transition:background-color .4s}
 .hbtn span{transition:transform .5s var(--out)}.hbtn:hover span{transform:translateX(4px)}
 @media (max-width:720px){.hero .hcta{order:1;margin-top:-6px;flex-direction:column;align-items:flex-start;gap:16px}}
 .hbtns a{white-space:nowrap}@media (max-width:400px){.hbtn{padding:14px 20px;font-size:14px}}
+/* artikelen: blog grid met verschuivende kolommen */
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,40px);margin-top:clamp(40px,5vw,72px);align-items:start}
+.bcol{display:flex;flex-direction:column;gap:clamp(36px,4.4vw,64px);will-change:transform}
+.bcol:nth-child(2){padding-top:clamp(60px,9vw,140px)}
+.bcol:nth-child(3){padding-top:clamp(24px,4vw,60px)}
+.bcard{display:flex;flex-direction:column;gap:12px}
+.bcard .media{border-radius:var(--rad);overflow:hidden}
+.bcard .media img{transition:transform 1.4s var(--out)}
+.bcard:hover .media img{transform:scale(1.05)}
+.bcard .label{margin-top:8px}
+.bcard h3{font:400 clamp(21px,1.75vw,27px)/1.22 var(--serif);margin:0}
+.bcard p{color:var(--mute);font-size:15px;margin:0}
+.bmore{font-size:14px;font-weight:500;display:inline-flex;gap:8px;align-items:center}
+.bmore em{font-style:normal;color:var(--a2);transition:transform .5s var(--out)}
+.bcard:hover .bmore em{transform:translateX(5px)}
+@media (max-width:1000px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bcol{display:contents}.bgrid{display:flex;flex-wrap:wrap}.bcard{width:calc(50% - clamp(10px,1.3vw,20px))}.bcol:nth-child(n){padding:0}}
+@media (max-width:720px){.bcard{width:100%}}

@@ -106,7 +106,7 @@ artikelen:()=>`
 <section class="ph"><h1 class="h1">${L(['Artikelen over UX,','AI en <span class="grad">prototyping</span>.'])}</h1>
 <p class="lead rv d2">Wat ik in de praktijk leer over UX-design, prototypen met AI, testen met echte gebruikers en design systems. Uitgeschreven voor designers, productteams en iedereen die er zelf mee aan de slag wil.</p></section>
 <section class="sec" style="padding-top:0">
-<div class="alist">${ARTS.map(a=>`<a class="rv" href="#art-${a.slug}" data-c="view">${media(a.img,'r43',false,'')}<span><span class="label">${a.cat}</span><h3>${a.title}</h3><p>${a.summary}</p></span><span class="ar">→</span></a>`).join('')}</div></section>${closer()}`,
+<div class="bgrid">${[0,1,2].map(c=>`<div class="bcol" data-sp="${[0,.09,.035][c]}">${ARTS.map((a,i)=>[a,i]).filter(([a,i])=>i%3===c).map(([a,i])=>`<a class="bcard rv" style="order:${i}" href="#art-${a.slug}" data-c="view">${media(a.img,['r45','r43','r11','r43','r45','r32','r11','r45','r43','r32','r45','r11','r43','r45','r32'][i%15],false,a.title)}<span class="label">${a.cat}</span><h3>${a.title}</h3><p>${a.summary}</p><span class="bmore">${LANG==='en'?'Read article':'Lees artikel'} <em>→</em></span></a>`).join('')}</div>`).join('')}</div></section>${closer()}`,
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer én prototyper.','Ik ontwerp zelf en maak','ideeën <span class="grad">razendsnel</span> tastbaar.'])}</h1>
@@ -274,7 +274,7 @@ artikelen:()=>`
 <section class="ph"><h1 class="h1">${L(['Articles on UX,','AI and <span class="grad">prototyping</span>.'])}</h1>
 <p class="lead rv d2">What I learn in practice about UX design, prototyping with AI, testing with real users and design systems. Written for designers, product teams and anyone who wants to put it to work.</p></section>
 <section class="sec" style="padding-top:0">
-<div class="alist">${ARTS.map(a=>`<a class="rv" href="#art-${a.slug}" data-c="view">${media(a.img,'r43',false,'')}<span><span class="label">${a.cat}</span><h3>${a.title}</h3><p>${a.summary}</p></span><span class="ar">→</span></a>`).join('')}</div></section>${closer()}`,
+<div class="bgrid">${[0,1,2].map(c=>`<div class="bcol" data-sp="${[0,.09,.035][c]}">${ARTS.map((a,i)=>[a,i]).filter(([a,i])=>i%3===c).map(([a,i])=>`<a class="bcard rv" style="order:${i}" href="#art-${a.slug}" data-c="view">${media(a.img,['r45','r43','r11','r43','r45','r32','r11','r45','r43','r32','r45','r11','r43','r45','r32'][i%15],false,a.title)}<span class="label">${a.cat}</span><h3>${a.title}</h3><p>${a.summary}</p><span class="bmore">${LANG==='en'?'Read article':'Lees artikel'} <em>→</em></span></a>`).join('')}</div>`).join('')}</div></section>${closer()}`,
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer and prototyper.','I design hands-on and make','ideas tangible <span class="grad">at speed</span>.'])}</h1>
@@ -455,7 +455,13 @@ const toTop=()=>{ if(lenis) lenis.scrollTo(0,{immediate:true,force:true}); windo
 })();
 
 let io=null, pars=[], growEl=null, qTimer=null;
-function initPage(){
+
+/* blog grid: kolommen verschuiven licht bij scrollen */
+function bgridPar(){ const cols=[...document.querySelectorAll('.bcol[data-sp]')]; if(!cols.length||RM||innerWidth<=720){cols.forEach(c=>c.style.transform='');return;}
+  const g=document.querySelector('.bgrid').getBoundingClientRect(); const y=Math.max(-200,Math.min(g.height,innerHeight-g.top));
+  cols.forEach(c=>{ c.style.transform=`translate3d(0,${(-y*parseFloat(c.dataset.sp)).toFixed(1)}px,0)`; }); }
+window.addEventListener('scroll',bgridPar,{passive:true}); window.addEventListener('resize',bgridPar);
+function initPage(){ setTimeout(bgridPar,0);
   if(io) io.disconnect();
   app.querySelectorAll('.media img').forEach(im=>{ const m=im.closest('.media'); if(im.complete&&im.naturalWidth) m.classList.add('ok'); else { im.addEventListener('load',()=>m.classList.add('ok'),{once:true}); im.addEventListener('error',()=>m.classList.add('ok'),{once:true}); } });
   pars=[...app.querySelectorAll('.par')];
