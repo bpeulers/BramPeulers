@@ -56,7 +56,7 @@ home:()=>`
     <div class="rv d1"><span class="label">Rol</span>Product designer</div>
     <div class="rv d2"><span class="label">Aanpak</span>Onderzoek, ontwerp en testen met echte gebruikers</div>
     <div class="rv d3"><span class="label">Sectoren</span>Energie, finance, verzekeringen, zorg, e-commerce & retail</div>
-    <div class="rv d4"><span class="label">Ervaring</span>10+ jaar product design</div>
+    <div class="rv d4"><span class="label">Ervaring</span>15 jaar product design</div>
     <a class="go rv d4" href="#portfolio" data-c="link"><i>↘</i>Bekijk mijn werk</a>
   </div>
   <div class="pic rv d2">${media('2408-brampeulers-portret','r45 pf',true,'Portret van Bram Peulers').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
@@ -110,7 +110,7 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer én prototyper.','Ik ontwerp zelf en maak','ideeën <span class="grad">razendsnel</span> tastbaar.'])}</h1>
- <div class="prose aprose rv"><p>Ik ben Bram Peulers, freelance product designer en eigenaar van De Merkenstudio. Al ruim tien jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
+ <div class="prose aprose rv"><p>Ik ben Bram Peulers, freelance product designer en eigenaar van De Merkenstudio. Al 15 jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
  <p>Mijn kracht zit in de combinatie. Ik ontwerp het zelf, tot in detail, én ik leid teams en beslissers door het proces, van eerste brainstorm tot besluit. Met AI maak ik razendsnel tastbaar wat er op tafel ligt. Geen weken wachten op een ontwerp, maar binnen dezelfde week een prototype om op te reageren. Die combinatie van maker en regisseur is nog vrij zeldzaam.</p>
  <p>Door de jaren heen heb ik gewerkt in sectoren waar veel op het spel staat en processen complex zijn: energie, finance, verzekeringen, zorg, e-commerce, retail en overheid. Ik weet hoe gereguleerde organisaties werken, hoe je ontwerpt rond bestaande systemen en wat er nodig is om business, IT en klant op één lijn te krijgen. Die domeinkennis maakt dat ik snel ingewerkt ben en de juiste vragen stel, in elke nieuwe organisatie.</p>
  <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p>
@@ -224,7 +224,7 @@ home:()=>`
     <div class="rv d1"><span class="label">Role</span>Product designer</div>
     <div class="rv d2"><span class="label">Approach</span>Research, design and testing with real users</div>
     <div class="rv d3"><span class="label">Sectors</span>Energy, finance, insurance, healthcare, e-commerce & retail</div>
-    <div class="rv d4"><span class="label">Experience</span>10+ years of product design</div>
+    <div class="rv d4"><span class="label">Experience</span>15 years of product design</div>
     <a class="go rv d4" href="#portfolio" data-c="link"><i>↘</i>View my work</a>
   </div>
   <div class="pic rv d2">${media('2408-brampeulers-portret','r45 pf',true,'Portrait of Bram Peulers').replace('loading="lazy"','loading="eager" fetchpriority="high"')}</div>
@@ -278,7 +278,7 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer and prototyper.','I design hands-on and make','ideas tangible <span class="grad">at speed</span>.'])}</h1>
- <div class="prose aprose rv"><p>I’m Bram Peulers, freelance product designer and owner of De Merkenstudio. I’ve been designing apps, websites and digital environments for more than ten years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
+ <div class="prose aprose rv"><p>I’m Bram Peulers, freelance product designer and owner of De Merkenstudio. I’ve been designing apps, websites and digital environments for 15 years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
  <p>My strength lies in the combination. I design it myself, down to the detail, and I guide teams and decision-makers through the process, from the first brainstorm to the final decision. With AI I make whatever is on the table tangible at speed. No waiting weeks for a design, but a prototype to react to within the same week. That combination of maker and director is still fairly rare.</p>
  <p>Over the years I have worked in sectors where a lot is at stake and processes are complex: energy, finance, insurance, healthcare, e-commerce, retail and government. I know how regulated organisations work, how to design around existing systems and what it takes to get business, IT and customer aligned. That domain knowledge means I get up to speed quickly and ask the right questions, in every new organisation.</p>
  <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p>
@@ -373,12 +373,12 @@ const META={
  nl:{home:'Bram Peulers is freelance product designer en facilitator. Van idee naar getest prototype, met AI en echte gebruikers. UX, service design en design systems.',
   portfolio:'Portfolio van Bram Peulers: apps, websites, portalen en design systems voor Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ en meer.',
   artikelen:'Artikelen van Bram Peulers over UX-design, AI-prototyping, usability-onderzoek, design systems en de samenwerking met development.',
-  about:'Over Bram Peulers: product designer en facilitator met ruim 10 jaar ervaring in energie, finance, verzekeringen, zorg, e-commerce en retail. Ook voor lange trajecten.',
+  about:'Over Bram Peulers: product designer en facilitator met 15 jaar ervaring in energie, finance, verzekeringen, zorg, e-commerce en retail. Ook voor lange trajecten.',
   contact:'Neem contact op met Bram Peulers voor product design, UX, service design, AI-prototyping of het faciliteren van workshops.'},
  en:{home:'Bram Peulers is a freelance product designer and facilitator. From idea to tested prototype, with AI and real users. UX, service design and design systems.',
   portfolio:'Portfolio of Bram Peulers: apps, websites, portals and design systems for Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ and more.',
   artikelen:'Articles by Bram Peulers on UX design, AI prototyping, usability research, design systems and collaboration with development.',
-  about:'About Bram Peulers: product designer and facilitator with 10+ years of experience in energy, finance, insurance, healthcare, e-commerce and retail. Also for long-term engagements.',
+  about:'About Bram Peulers: product designer and facilitator with 15 years of experience in energy, finance, insurance, healthcare, e-commerce and retail. Also for long-term engagements.',
   contact:'Get in touch with Bram Peulers for product design, UX, service design, AI prototyping or workshop facilitation.'}
 };
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };
