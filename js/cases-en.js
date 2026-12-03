@@ -13,7 +13,7 @@ window.CASEDATA_EN=[
  ['t','<h2>Approach &amp; collaboration</h2><p>From analysis to delivery I work closely with product owners, developers and stakeholders. I organise brainstorm sessions, facilitate discussions and regularly spar with the people involved to sharpen ideas, share insights and arrive at solutions everyone supports.</p><ol><li>Analysing existing customer journeys and user needs</li><li>Organising brainstorms and co-creation sessions</li><li>Translating insights into UX concepts and prototypes in Figma</li><li>Validating solutions with users and stakeholders</li><li>Turning designs into feasible solutions</li></ol><h3>Result &amp; impact</h3><ul><li>Innovative concepts for the digital energy environment</li><li>More insight into energy usage and generation</li><li>Improved user flows for payment processes</li><li>Better alignment between stakeholders, business and development</li><li>User-friendly solutions that connect customer needs and business goals</li></ul>','23']
  ]},
 
-{slug:'achmea',client:'Achmea',title:'Multi-brand solutions',role:'UX designer',period:'2025 – present',cat:'apps',thumb:'2603-achmea-mockup',
+{slug:'achmea',client:'Achmea',title:'Multi-brand solutions',role:'UX designer',period:'2025 – 2026',cat:'apps',thumb:'2603-achmea-mockup',
  intro:'At Achmea I work as a UX designer on a complex and strategic programme: redesigning the claims journey for customers of the organisation’s main brands, Centraal Beheer, Interpolis and FBTO. Where brand-specific solutions used to be the norm, we are now building a multi-label, generic base flow that every brand can use. I design solutions for both the web and the native apps.',
  blocks:[
  ['i',['2603-achmea-mockup'],1],

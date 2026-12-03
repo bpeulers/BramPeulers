@@ -56,7 +56,7 @@ From analysis to delivery I work closely with product owners, developers and sta
 ## Achmea — Multi-brand solutions
 
 URL: https://www.brampeulers.com/en/cases/achmea/
-Role: UX designer · Period: 2025 – present
+Role: UX designer · Period: 2025 – 2026
 
 At Achmea I work as a UX designer on a complex and strategic programme: redesigning the claims journey for customers of the organisation’s main brands, Centraal Beheer, Interpolis and FBTO. Where brand-specific solutions used to be the norm, we are now building a multi-label, generic base flow that every brand can use. I design solutions for both the web and the native apps.
 
@@ -690,7 +690,7 @@ An assignment ends; the system remains. So make sure everything you add is well 
 
 URL: https://www.brampeulers.com/en/articles/multi-brand-design/
 
-More and more organisations have several brands under one roof. Each brand has its own look, but behind the scenes the processes are often very similar. So why design the same flow again for every brand? At Achmea I work on exactly that question: one claims flow for Centraal Beheer, Interpolis and FBTO, on the web and in the apps. See the Achmea case here.
+More and more organisations have several brands under one roof. Each brand has its own look, but behind the scenes the processes are often very similar. So why design the same flow again for every brand? At Achmea I worked on exactly that question: one claims flow for Centraal Beheer, Interpolis and FBTO, on the web and in the apps. See the Achmea case here.
 
 ### What does it bring?
 You design, build and maintain once instead of three times. An improvement benefits all brands straight away. And customers get the same well-tested experience everywhere.
