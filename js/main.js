@@ -110,7 +110,7 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer én prototyper.','Ik ontwerp zelf en maak','ideeën <span class="grad">razendsnel</span> tastbaar.'])}</h1>
- <div class="prose aprose rv"><p>Ik ben Bram Peulers, freelance product designer en eigenaar van De Merkenstudio. Al 15 jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
+ <div class="prose aprose rv"><p>Ik ben Bram Peulers, freelance senior product designer uit Amersfoort en eigenaar van De Merkenstudio. Ik werk voor opdrachtgevers in heel Nederland, op locatie en remote. Al 15 jaar ontwerp ik apps, websites en digitale omgevingen, en dat doe ik nog altijd met veel plezier zelf: van flows en wireframes tot pixel-perfect UI en een schaalbaar design system. Tegelijk neem ik steeds vaker de regie, zodat teams sneller tot de juiste keuzes komen.</p>
  <p>Mijn kracht zit in de combinatie. Ik ontwerp het zelf, tot in detail, én ik leid teams en beslissers door het proces, van eerste brainstorm tot besluit. Met AI maak ik razendsnel tastbaar wat er op tafel ligt. Geen weken wachten op een ontwerp, maar binnen dezelfde week een prototype om op te reageren. Die combinatie van maker en regisseur is nog vrij zeldzaam.</p>
  <p>Door de jaren heen heb ik gewerkt in sectoren waar veel op het spel staat en processen complex zijn: energie, finance, verzekeringen, zorg, e-commerce, retail en overheid. Ik weet hoe gereguleerde organisaties werken, hoe je ontwerpt rond bestaande systemen en wat er nodig is om business, IT en klant op één lijn te krijgen. Die domeinkennis maakt dat ik snel ingewerkt ben en de juiste vragen stel, in elke nieuwe organisatie.</p>
  <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p>
@@ -142,6 +142,7 @@ contact:()=>`
  <div><h1 class="h1">${L(['Laten we iets','bouwen dat','<span class="grad">werkt</span>.'])}</h1>
  <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Een idee, een team dat vastzit of een concept dat nog ontworpen moet worden? Plan een vrijblijvend gesprek. Binnen een paar weken heb je iets tastbaars om te testen.</p>
  <div class="clinks rv d3"><span class="label">Direct contact</span>
+  <span class="cloc">Amersfoort · heel Nederland &amp; remote</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
@@ -278,7 +279,7 @@ artikelen:()=>`
 
 about:()=>`
 <section class="ph aboutph"><h1 class="h1">${L(['Designer and prototyper.','I design hands-on and make','ideas tangible <span class="grad">at speed</span>.'])}</h1>
- <div class="prose aprose rv"><p>I’m Bram Peulers, freelance product designer and owner of De Merkenstudio. I’ve been designing apps, websites and digital environments for 15 years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
+ <div class="prose aprose rv"><p>I’m Bram Peulers, a freelance senior product designer based in Amersfoort, the Netherlands, and owner of De Merkenstudio. I work for clients across the Netherlands, on site and remotely. I’ve been designing apps, websites and digital environments for 15 years, and I still love doing the hands-on work myself: from flows and wireframes to pixel-perfect UI and a scalable design system. At the same time, I increasingly take the lead so teams reach the right decisions faster.</p>
  <p>My strength lies in the combination. I design it myself, down to the detail, and I guide teams and decision-makers through the process, from the first brainstorm to the final decision. With AI I make whatever is on the table tangible at speed. No waiting weeks for a design, but a prototype to react to within the same week. That combination of maker and director is still fairly rare.</p>
  <p>Over the years I have worked in sectors where a lot is at stake and processes are complex: energy, finance, insurance, healthcare, e-commerce, retail and government. I know how regulated organisations work, how to design around existing systems and what it takes to get business, IT and customer aligned. That domain knowledge means I get up to speed quickly and ask the right questions, in every new organisation.</p>
  <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p>
@@ -310,6 +311,7 @@ contact:()=>`
  <div><h1 class="h1">${L(['Let’s build','something that','<span class="grad">works</span>.'])}</h1>
  <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">An idea, a team that’s stuck or a concept that still needs to be designed? Schedule a no-obligation call. Within a few weeks you’ll have something tangible to test.</p>
  <div class="clinks rv d3"><span class="label">Direct contact</span>
+  <span class="cloc">Amersfoort · across the Netherlands &amp; remote</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
@@ -354,14 +356,14 @@ let CD,CASES,HOMECASES,HERO,PF,CAT,SVC,QUOTES,ARTS,V,LANG=null;
 
 /* ---------- language ---------- */
 const STR={
- nl:{nav_portfolio:'Werk',nav_art:'Artikelen',nav_about:'Over mij',sub:'Product designer & facilitator',mtag:'Product design · AI-prototyping',close:'Sluiten ✕',
+ nl:{nav_portfolio:'Werk',nav_art:'Artikelen',nav_about:'Over mij',sub:'Freelance Senior Product Designer (UX/UI)',mtag:'Product design · AI-prototyping',close:'Sluiten ✕',
   view:'Bekijk',zoom:'Vergroot',lbCase:'Dit project is uitgewerkt als volledige case, met uitdaging, aanpak en resultaat.',lbArch:n=>'Een ontwerp voor '+n+' uit mijn archief.',lbRead:'Lees de case',
   fErr:'Vul je naam, een geldig e-mailadres en je bericht in.',fBusy:'Bezig met versturen…',fOk:n=>'Bedankt, '+n+'! Je bericht is verstuurd. Ik neem zo snel mogelijk contact met je op.',fFail:'Versturen lukte niet. Mail je bericht direct naar <a class="ulink" href="mailto:'+MAIL+'">'+MAIL+'</a>.',fSubj:'Nieuw bericht via brampeulers.com',
-  menu:'Menu openen',titles:{home:'Product designer & facilitator',portfolio:'Werk',artikelen:'Artikelen',about:'Over mij',contact:'Contact'}},
- en:{nav_portfolio:'Work',nav_art:'Articles',nav_about:'About',sub:'Product designer & facilitator',mtag:'Product design · AI prototyping',close:'Close ✕',
+  menu:'Menu openen',titles:{home:'Freelance Senior Product Designer (UX/UI)',portfolio:'Werk',artikelen:'Artikelen',about:'Over mij',contact:'Contact'}},
+ en:{nav_portfolio:'Work',nav_art:'Articles',nav_about:'About',sub:'Freelance Senior Product Designer (UX/UI)',mtag:'Product design · AI prototyping',close:'Close ✕',
   view:'View',zoom:'Zoom',lbCase:'This project is written up as a full case, with challenge, approach and result.',lbArch:n=>'A design for '+n+' from my archive.',lbRead:'Read the case',
   fErr:'Please enter your name, a valid email address and your message.',fBusy:'Sending…',fOk:n=>'Thanks, '+n+'! Your message has been sent. I’ll get back to you as soon as possible.',fFail:'Sending failed. Please email your message directly to <a class="ulink" href="mailto:'+MAIL+'">'+MAIL+'</a>.',fSubj:'New message via brampeulers.com (EN)',
-  menu:'Open menu',titles:{home:'Product designer & facilitator',portfolio:'Work',artikelen:'Articles',about:'About',contact:'Contact'}}
+  menu:'Open menu',titles:{home:'Freelance Senior Product Designer (UX/UI)',portfolio:'Work',artikelen:'Articles',about:'About',contact:'Contact'}}
 };
 let S=STR.nl;
 const SITE='https://www.brampeulers.com';
@@ -370,15 +372,15 @@ const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'cases/'+h.slice(5):h.starts
 const hl=r=>pathOf(LANG,r);
 const fixLinks=root=>{ root.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href'); if(h.length>1) a.setAttribute('href',hl(h.slice(1)))}); };
 const META={
- nl:{home:'Bram Peulers is freelance product designer en facilitator. Van idee naar getest prototype, met AI en echte gebruikers. UX, service design en design systems.',
+ nl:{home:'Bram Peulers is freelance senior product designer (UX/UI) uit Amersfoort. Van strategie tot getest prototype, met AI en echte gebruikers. Voor opdrachtgevers in heel Nederland.',
   portfolio:'Portfolio van Bram Peulers: apps, websites, portalen en design systems voor Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ en meer.',
   artikelen:'Artikelen van Bram Peulers over UX-design, AI-prototyping, usability-onderzoek, design systems en de samenwerking met development.',
-  about:'Over Bram Peulers: product designer en facilitator met 15 jaar ervaring in energie, finance, verzekeringen, zorg, e-commerce en retail. Ook voor lange trajecten.',
+  about:'Over Bram Peulers: freelance senior product designer uit Amersfoort met 15 jaar ervaring in energie, finance, verzekeringen, zorg, e-commerce en retail. Ook voor lange trajecten.',
   contact:'Neem contact op met Bram Peulers voor product design, UX, service design, AI-prototyping of het faciliteren van workshops.'},
- en:{home:'Bram Peulers is a freelance product designer and facilitator. From idea to tested prototype, with AI and real users. UX, service design and design systems.',
+ en:{home:'Bram Peulers is a freelance senior product designer (UX/UI) based in Amersfoort, the Netherlands. From strategy to tested prototype, with AI and real users.',
   portfolio:'Portfolio of Bram Peulers: apps, websites, portals and design systems for Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ and more.',
   artikelen:'Articles by Bram Peulers on UX design, AI prototyping, usability research, design systems and collaboration with development.',
-  about:'About Bram Peulers: product designer and facilitator with 15 years of experience in energy, finance, insurance, healthcare, e-commerce and retail. Also for long-term engagements.',
+  about:'About Bram Peulers: freelance senior product designer based in Amersfoort with 15 years of experience in energy, finance, insurance, healthcare, e-commerce and retail. Also for long-term engagements.',
   contact:'Get in touch with Bram Peulers for product design, UX, service design, AI prototyping or workshop facilitation.'}
 };
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };

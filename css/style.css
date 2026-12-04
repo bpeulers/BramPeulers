@@ -540,3 +540,4 @@ html{transition:background-color .4s}
 .bcard:hover .bmore em{transform:translateX(5px)}
 @media (max-width:1000px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bcol{display:contents}.bgrid{display:flex;flex-wrap:wrap}.bcard{width:calc(50% - clamp(10px,1.3vw,20px))}.bcol:nth-child(n){padding:0}}
 @media (max-width:720px){.bcard{width:100%}}
+.cloc{font-size:15px;color:var(--ink2)}
