@@ -372,17 +372,19 @@ const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'cases/'+h.slice(5):h.starts
 const hl=r=>pathOf(LANG,r);
 const fixLinks=root=>{ root.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href'); if(h.length>1) a.setAttribute('href',hl(h.slice(1)))}); };
 const META={
- nl:{home:'Bram Peulers is freelance senior product designer (UX/UI) uit Amersfoort. Van strategie tot getest prototype, met AI en echte gebruikers. Voor opdrachtgevers in heel Nederland.',
-  portfolio:'Portfolio van Bram Peulers: apps, websites, portalen en design systems voor Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ en meer.',
-  artikelen:'Artikelen van Bram Peulers over UX-design, AI-prototyping, usability-onderzoek, design systems en de samenwerking met development.',
-  about:'Over Bram Peulers: freelance senior product designer uit Amersfoort met 15 jaar ervaring in energie, finance, verzekeringen, zorg, e-commerce en retail. Ook voor lange trajecten.',
-  contact:'Neem contact op met Bram Peulers voor product design, UX, service design, AI-prototyping of het faciliteren van workshops.'},
- en:{home:'Bram Peulers is a freelance senior product designer (UX/UI) based in Amersfoort, the Netherlands. From strategy to tested prototype, with AI and real users.',
-  portfolio:'Portfolio of Bram Peulers: apps, websites, portals and design systems for Essent, Achmea, Eneco, SNS, ASN Bank, Triodos, VGZ and more.',
-  artikelen:'Articles by Bram Peulers on UX design, AI prototyping, usability research, design systems and collaboration with development.',
-  about:'About Bram Peulers: freelance senior product designer based in Amersfoort with 15 years of experience in energy, finance, insurance, healthcare, e-commerce and retail. Also for long-term engagements.',
-  contact:'Get in touch with Bram Peulers for product design, UX, service design, AI prototyping or workshop facilitation.'}
+ nl:{home:'Freelance senior product designer (UX/UI) uit Amersfoort. Van strategie tot getest prototype, met AI en echte gebruikers. 15 jaar ervaring, beschikbaar vanaf april 2027.',
+  portfolio:'Bekijk UX/UI-cases van Bram Peulers voor Essent, Achmea, Eneco, Interpolis, SNS en meer: apps, websites, klantomgevingen en design systems.',
+  artikelen:'Praktische artikelen over UX-design, prototypen met AI, usability-testen met echte klanten en design systems. Door freelance product designer Bram Peulers.',
+  about:'Bram Peulers is freelance senior product designer uit Amersfoort met 15 jaar ervaring in energie, finance, verzekeringen en zorg. Voor sprints en lange trajecten.',
+  contact:'Op zoek naar een freelance product designer of UX designer? Neem contact op met Bram Peulers uit Amersfoort. Werkzaam in heel Nederland, op locatie en remote.'},
+ en:{home:'Freelance senior product designer (UX/UI) based in Amersfoort, the Netherlands. From strategy to tested prototype, with AI and real users. 15 years of experience.',
+  portfolio:'See UX/UI case studies by Bram Peulers for Essent, Achmea, Eneco, Interpolis, SNS and more: apps, websites, customer portals and design systems.',
+  artikelen:'Practical articles on UX design, prototyping with AI, usability testing with real customers and design systems. By freelance product designer Bram Peulers.',
+  about:'Bram Peulers is a freelance senior product designer based in Amersfoort with 15 years of experience in energy, finance, insurance and healthcare.',
+  contact:'Looking for a freelance product designer or UX designer? Get in touch with Bram Peulers, based in Amersfoort and working across the Netherlands and remotely.'}
 };
+const FULL={nl:{home:'Bram Peulers — Freelance Senior Product Designer (UX/UI)',portfolio:'Werk & UX-cases — Bram Peulers, freelance product designer',artikelen:'Artikelen over UX, AI en prototyping — Bram Peulers',about:'Over mij — Bram Peulers, product designer uit Amersfoort',contact:'Contact — Freelance product designer inhuren | Bram Peulers'},
+ en:{home:'Bram Peulers — Freelance Senior Product Designer (UX/UI)',portfolio:'Work & UX case studies — Bram Peulers, freelance product designer',artikelen:'Articles on UX, AI and prototyping — Bram Peulers',about:'About — Bram Peulers, product designer based in Amersfoort',contact:'Contact — Hire a freelance product designer | Bram Peulers'}};
 const clip=t=>{ t=t.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim(); return t.length>158?t.slice(0,155).replace(/\s+\S*$/,'')+'…':t; };
 const setTag=(sel,make)=>{ let el=document.head.querySelector(sel); if(!el){ el=make(); document.head.appendChild(el); } return el; };
 const meta=(attr,key,val)=>setTag(`meta[${attr}="${key}"]`,()=>{const m=document.createElement('meta');m.setAttribute(attr,key);return m}).setAttribute('content',val);
@@ -551,10 +553,10 @@ setInterval(clock,20000);
 /* ---------- router + transitions ---------- */
 function resolve(){
   const rt=route(); setLang(rt.l); const h=rt.h;
-  if(h.startsWith('case-')){ const AL={eneco:'eneco-app',ockto:'ockto-ds'}; const sl=AL[h.slice(5)]||h.slice(5); const c=CD.find(x=>x.slug===sl); if(c) return {key:'portfolio',h:'case-'+c.slug,c,html:V.case(c),title:c.client+' — '+c.title,full:c.client+': '+c.title+' — Bram Peulers',desc:clip(c.intro)}; }
-  if(h.startsWith('art-')){ const a=ARTS.find(x=>x.slug===h.slice(4)); if(a) return {key:'artikelen',h,a,html:V.art(a),title:a.title,full:a.title+' — Bram Peulers',desc:clip(a.summary+' '+a.body)}; }
+  if(h.startsWith('case-')){ const AL={eneco:'eneco-app',ockto:'ockto-ds'}; const sl=AL[h.slice(5)]||h.slice(5); const c=CD.find(x=>x.slug===sl); if(c) return {key:'portfolio',h:'case-'+c.slug,c,html:V.case(c),title:c.client+' — '+c.title,full:c.client+': '+c.title+(LANG==='en'?' — UX case study':' — UX-case')+' | Bram Peulers',desc:clip((LANG==='en'?c.client+' case study by freelance product designer Bram Peulers. ':c.client+'-case van freelance product designer Bram Peulers. ')+c.intro)}; }
+  if(h.startsWith('art-')){ const a=ARTS.find(x=>x.slug===h.slice(4)); if(a) return {key:'artikelen',h,a,html:V.art(a),title:a.title,full:a.title+' | Bram Peulers',desc:clip(a.summary+' '+a.body)}; }
   const k=V[h]&&h!=='case'&&h!=='art'?h:'home';
-  return {key:k,h:k,html:V[k](),title:S.titles[k],full:k==='home'?'Bram Peulers — '+S.titles.home:S.titles[k]+' — Bram Peulers',desc:META[LANG][k]};
+  return {key:k,h:k,html:V[k](),title:S.titles[k],full:FULL[LANG][k]||S.titles[k]+' — Bram Peulers',desc:META[LANG][k]};
 }
 function render(){
   const r=resolve(); app.innerHTML=r.html; fixLinks(app); setHead(r,r.h); window.__route=r.h; document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('href',pathOf(x.dataset.l,r.h)));
