@@ -545,3 +545,5 @@ html{transition:background-color .4s}
 .lpic .media{border-radius:var(--rad);overflow:hidden}
 .lpic .media img{object-position:40% 35%}
 @media (max-width:720px){.lpic{width:100%;margin-bottom:8px}}
+.lpic{margin-top:clamp(80px,9vw,150px);width:min(100%,560px)}
+@media (max-width:720px){.lpic{margin-top:40px;width:100%}}
