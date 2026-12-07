@@ -541,3 +541,7 @@ html{transition:background-color .4s}
 @media (max-width:1000px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.bcol{display:contents}.bgrid{display:flex;flex-wrap:wrap}.bcard{width:calc(50% - clamp(10px,1.3vw,20px))}.bcol:nth-child(n){padding:0}}
 @media (max-width:720px){.bcard{width:100%}}
 .cloc{font-size:15px;color:var(--ink2)}
+.lpic{margin-top:clamp(32px,4vw,56px);width:min(100%,420px)}
+.lpic .media{border-radius:var(--rad);overflow:hidden}
+.lpic .media img{object-position:40% 35%}
+@media (max-width:720px){.lpic{width:100%;margin-bottom:8px}}

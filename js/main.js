@@ -118,7 +118,8 @@ about:()=>`
  <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers op een houten brug in het bos')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers tijdens een ontwerpsessie" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
- <div><h2 class="h2">${L(['Ook voor','<span class="grad">lange</span> trajecten.'])}</h2></div>
+ <div><h2 class="h2">${L(['Ook voor','<span class="grad">lange</span> trajecten.'])}</h2>
+  <div class="lpic rv d1">${media('2612-bram-normandie-bw','r45',true,'Bram Peulers in een straatje in Normandië')}</div></div>
  <div class="prose rv d1"><p>Naast korte sprints kun je me ook voor een langere periode vastleggen, bijvoorbeeld voor een jaar. Ik draai dan mee in één of meerdere teams, als vast onderdeel van de organisatie, en voeg vanaf de eerste week waarde toe.</p>
  <p>Ik ben een aanpakker en een harde werker. Ik leer een organisatie snel kennen, zie waar het knelt en zet dat om in concrete verbeteringen. Ik ben slim, ambitieus en neem geen genoegen met "goed genoeg": ik wil altijd het hoogst haalbare qua design.</p>
  <ul class="lfacts">
@@ -287,7 +288,8 @@ about:()=>`
  <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers on a wooden bridge in the woods')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers during a design session" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
- <div><h2 class="h2">${L(['Also for','<span class="grad">long-term</span> engagements.'])}</h2></div>
+ <div><h2 class="h2">${L(['Also for','<span class="grad">long-term</span> engagements.'])}</h2>
+  <div class="lpic rv d1">${media('2612-bram-normandie-bw','r45',true,'Bram Peulers in a street in Normandy')}</div></div>
  <div class="prose rv d1"><p>Besides short sprints, you can also book me for a longer period, for example a year. I then work within one or more teams, as a fixed part of the organisation, and add value from the very first week.</p>
  <p>I’m a doer and a hard worker. I get to know an organisation quickly, see where things get stuck and turn that into concrete improvements. I’m smart, ambitious and never settle for "good enough": I always aim for the highest possible design quality.</p>
  <ul class="lfacts">
