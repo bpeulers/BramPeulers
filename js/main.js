@@ -115,11 +115,10 @@ about:()=>`
  <p>Door de jaren heen heb ik gewerkt in sectoren waar veel op het spel staat en processen complex zijn: energie, finance, verzekeringen, zorg, e-commerce, retail en overheid. Ik weet hoe gereguleerde organisaties werken, hoe je ontwerpt rond bestaande systemen en wat er nodig is om business, IT en klant op één lijn te krijgen. Die domeinkennis maakt dat ik snel ingewerkt ben en de juiste vragen stel, in elke nieuwe organisatie.</p>
  <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p>
  <a class="go" href="#contact" data-c="link"><i>↘</i>Vrijblijvend kennismaken</a></div>
- <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers op een houten brug in het bos')}</div></section>
+ <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers tijdens een ontwerpsessie" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
- <div><h2 class="h2">${L(['Ook voor','<span class="grad">lange</span> trajecten.'])}</h2>
-  <div class="lpic rv d1">${media('2612-bram-normandie-bw','r45',true,'Bram Peulers in een straatje in Normandië')}</div></div>
+ <div><h2 class="h2">${L(['Ook voor','<span class="grad">lange</span> trajecten.'])}</h2></div>
  <div class="prose rv d1"><p>Naast korte sprints kun je me ook voor een langere periode vastleggen, bijvoorbeeld voor een jaar. Ik draai dan mee in één of meerdere teams, als vast onderdeel van de organisatie, en voeg vanaf de eerste week waarde toe.</p>
  <p>Ik ben een aanpakker en een harde werker. Ik leer een organisatie snel kennen, zie waar het knelt en zet dat om in concrete verbeteringen. Ik ben slim, ambitieus en neem geen genoegen met "goed genoeg": ik wil altijd het hoogst haalbare qua design.</p>
  <ul class="lfacts">
@@ -285,11 +284,10 @@ about:()=>`
  <p>Over the years I have worked in sectors where a lot is at stake and processes are complex: energy, finance, insurance, healthcare, e-commerce, retail and government. I know how regulated organisations work, how to design around existing systems and what it takes to get business, IT and customer aligned. That domain knowledge means I get up to speed quickly and ask the right questions, in every new organisation.</p>
  <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p>
  <a class="go" href="#contact" data-c="link"><i>↘</i>Let’s get acquainted</a></div>
- <div class="apic rv d2">${media('2611-bram-peulers-brug','r45 pf',true,'Bram Peulers on a wooden bridge in the woods')}</div></section>
+ <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portrait of Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers during a design session" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
- <div><h2 class="h2">${L(['Also for','<span class="grad">long-term</span> engagements.'])}</h2>
-  <div class="lpic rv d1">${media('2612-bram-normandie-bw','r45',true,'Bram Peulers in a street in Normandy')}</div></div>
+ <div><h2 class="h2">${L(['Also for','<span class="grad">long-term</span> engagements.'])}</h2></div>
  <div class="prose rv d1"><p>Besides short sprints, you can also book me for a longer period, for example a year. I then work within one or more teams, as a fixed part of the organisation, and add value from the very first week.</p>
  <p>I’m a doer and a hard worker. I get to know an organisation quickly, see where things get stuck and turn that into concrete improvements. I’m smart, ambitious and never settle for "good enough": I always aim for the highest possible design quality.</p>
  <ul class="lfacts">
