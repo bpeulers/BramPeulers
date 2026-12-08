@@ -551,3 +551,4 @@ html{transition:background-color .4s}
 @media (min-width:721px){.hero{min-height:0;padding-top:clamp(200px,27vh,280px);row-gap:clamp(32px,4.5vh,52px)}.hero .facts,.hero .pic{align-self:start}}
 @media (max-width:720px){.hero{padding-top:150px;gap:24px}}
 .aboutph .apic .media img{object-position:50% 40%}@media (max-width:720px){.aboutph .apic .media img{object-position:50% 38%}}
+.cvdl{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
