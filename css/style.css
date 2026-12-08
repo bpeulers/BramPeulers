@@ -548,5 +548,5 @@ html{transition:background-color .4s}
 .lpic{margin-top:clamp(80px,9vw,150px);width:min(100%,560px)}
 @media (max-width:720px){.lpic{margin-top:40px;width:100%}}
 /* hero compacter: blok direct zichtbaar */
-@media (min-width:721px){.hero{min-height:0;padding-top:clamp(140px,19vh,210px);row-gap:clamp(32px,4.5vh,52px)}.hero .facts,.hero .pic{align-self:start}}
-@media (max-width:720px){.hero{padding-top:104px;gap:24px}}
+@media (min-width:721px){.hero{min-height:0;padding-top:clamp(200px,27vh,280px);row-gap:clamp(32px,4.5vh,52px)}.hero .facts,.hero .pic{align-self:start}}
+@media (max-width:720px){.hero{padding-top:150px;gap:24px}}
