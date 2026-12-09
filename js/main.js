@@ -132,7 +132,7 @@ about:()=>`
  <ol class="steps">${['Week 1 · Samen scherp krijgen — workshop met team en beslissers: wat is het probleem, voor wie, en wanneer is het een succes?','Week 1–2 · Snel tastbaar maken — met AI meerdere richtingen bouwen als klikbaar prototype','Week 2–3 · Testen en kiezen — valideren met echte gebruikers en samen met beslissers een richting kiezen','Week 3–4 · Vastleggen en overdragen — het gekozen concept uitwerken, klaar voor development'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
 <section class="sec" style="padding-top:0"><div class="skills">
  <div class="rv"><h2 class="h3">Vaardigheden</h2><ul>${['Workshops & facilitatie','Begeleiden van besluitvorming','AI-prototyping','Ontwerpen van AI-producten','User research & validatie','UX & UI design','Design systems','Customer journeys','Webtoegankelijkheid'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
- <div class="rv d2"><h2 class="h3">Tools</h2><ul>${['Figma','AI-tools voor prototyping','Sketch & Adobe'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d3"><h2 class="h3">Sectoren & domeinen</h2><ul>${['Energie','Finance','Verzekeringen','Zorg','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
@@ -301,7 +301,7 @@ about:()=>`
  <ol class="steps">${['Week 1 · Getting sharp together — workshop with team and decision-makers: what is the problem, for whom, and when is it a success?','Week 1–2 · Making it tangible fast — using AI to build several directions as a clickable prototype','Week 2–3 · Testing and choosing — validating with real users and choosing a direction together with decision-makers','Week 3–4 · Capturing and handing over — working out the chosen concept, ready for development'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
 <section class="sec" style="padding-top:0"><div class="skills">
  <div class="rv"><h2 class="h3">Skills</h2><ul>${['Workshops & facilitation','Guiding decision-making','AI prototyping','Designing AI products','User research & validation','UX & UI design','Design systems','Customer journeys','Web accessibility'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
- <div class="rv d2"><h2 class="h3">Tools</h2><ul>${['Figma','AI tools for prototyping','Sketch & Adobe'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d3"><h2 class="h3">Sectors & domains</h2><ul>${['Energy','Finance','Insurance','Healthcare','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Clients"><div class="tr">${marq()}</div></section>${closer()}`,

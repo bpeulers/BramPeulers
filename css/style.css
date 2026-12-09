@@ -552,3 +552,11 @@ html{transition:background-color .4s}
 @media (max-width:720px){.hero{padding-top:150px;gap:24px}}
 .aboutph .apic .media img{object-position:50% 40%}@media (max-width:720px){.aboutph .apic .media img{object-position:50% 38%}}
 .cvdl{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+/* skillbalkjes zoals in het cv */
+.sbars{list-style:none;padding:0;margin:0}
+.sbars li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:16px;padding:10px 0;border-top:0!important}
+.sbars span{font-size:15px}
+.sbars i{display:block;height:5px;border-radius:3px;background:rgba(var(--inkrgb),.1);position:relative;overflow:hidden}
+.sbars i::after{content:"";position:absolute;inset:0;width:var(--v);border-radius:inherit;background:linear-gradient(90deg,var(--a2),var(--cg2));transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--out) .2s}
+.rv.in .sbars i::after,.sbars.in i::after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.sbars i::after{transform:none;transition:none}}
