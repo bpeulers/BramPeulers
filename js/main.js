@@ -114,7 +114,8 @@ about:()=>`
  <div class="cvdl"><a class="btn" href="/media/cv-bram-peulers-nl.pdf?v=2612f" download="CV Bram Peulers (NL).pdf" data-c="link">↓ Download cv (Nederlands)</a><a class="btn ghost" href="/media/cv-bram-peulers-en.pdf?v=2612f" download="CV Bram Peulers (EN).pdf" data-c="link">↓ Download cv (Engels)</a></div>
  <p>Mijn kracht zit in de combinatie. Ik ontwerp het zelf, tot in detail, én ik leid teams en beslissers door het proces, van eerste brainstorm tot besluit. Met AI maak ik razendsnel tastbaar wat er op tafel ligt. Geen weken wachten op een ontwerp, maar binnen dezelfde week een prototype om op te reageren. Die combinatie van maker en regisseur is nog vrij zeldzaam.</p>
  <p>Door de jaren heen heb ik gewerkt in sectoren waar veel op het spel staat en processen complex zijn: energie, finance, verzekeringen, zorg, e-commerce, retail en overheid. Ik weet hoe gereguleerde organisaties werken, hoe je ontwerpt rond bestaande systemen en wat er nodig is om business, IT en klant op één lijn te krijgen. Die domeinkennis maakt dat ik snel ingewerkt ben en de juiste vragen stel, in elke nieuwe organisatie.</p>
- <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p></div>
+ <p>Daarnaast verdiep ik me in het ontwerpen van AI-producten zelf. Hoe ontwerp je vertrouwen, fouten en controle in AI-functies? Daar is nog weinig expertise, en juist daar wil ik het verschil maken.</p>
+ <div class="skills sk1 rv"><div><h2 class="h3">Sectoren & domeinen</h2><ul class="dchips">${['Energie','Finance','Verzekeringen','Zorg','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div></div></div>
  <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portret van Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers tijdens een ontwerpsessie" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
@@ -133,7 +134,6 @@ about:()=>`
 <section class="sec" style="padding-top:0"><div class="skills">
  <div class="rv"><h2 class="h3">Vaardigheden</h2><ul class="sbars">${[['Workshops & facilitatie',90],['Begeleiden van besluitvorming',85],['AI-prototyping',92],['Ontwerpen van AI-producten',85],['User research & validatie',88],['UX & UI design',96],['Design systems',92],['Customer journeys',88],['Webtoegankelijkheid',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d3"><h2 class="h3">Sectoren & domeinen</h2><ul class="dchips">${['Energie','Finance','Verzekeringen','Zorg','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
@@ -283,7 +283,8 @@ about:()=>`
  <div class="cvdl"><a class="btn" href="/media/cv-bram-peulers-en.pdf?v=2612f" download="CV Bram Peulers (EN).pdf" data-c="link">↓ Download CV (English)</a><a class="btn ghost" href="/media/cv-bram-peulers-nl.pdf?v=2612f" download="CV Bram Peulers (NL).pdf" data-c="link">↓ Download CV (Dutch)</a></div>
  <p>My strength lies in the combination. I design it myself, down to the detail, and I guide teams and decision-makers through the process, from the first brainstorm to the final decision. With AI I make whatever is on the table tangible at speed. No waiting weeks for a design, but a prototype to react to within the same week. That combination of maker and director is still fairly rare.</p>
  <p>Over the years I have worked in sectors where a lot is at stake and processes are complex: energy, finance, insurance, healthcare, e-commerce, retail and government. I know how regulated organisations work, how to design around existing systems and what it takes to get business, IT and customer aligned. That domain knowledge means I get up to speed quickly and ask the right questions, in every new organisation.</p>
- <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p></div>
+ <p>I’m also going deeper into designing AI products themselves. How do you design trust, errors and control into AI features? There is still little expertise there, and that is exactly where I want to make a difference.</p>
+ <div class="skills sk1 rv"><div><h2 class="h3">Sectors & domains</h2><ul class="dchips">${['Energy','Finance','Insurance','Healthcare','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div></div></div>
  <div class="apic rv d2">${media('2612-bram-portret-profiel-bw','r45 pf',true,'Portrait of Bram Peulers')}</div></section>
 <section class="sec"><div class="media r169 rv">${'<div class="par"><img src="/media/2303-dgrop-bw.webp" alt="Bram Peulers during a design session" loading="lazy"></div>'}</div></section>
 <section class="sec long"><div class="split">
@@ -302,7 +303,6 @@ about:()=>`
 <section class="sec" style="padding-top:0"><div class="skills">
  <div class="rv"><h2 class="h3">Skills</h2><ul class="sbars">${[['Workshops & facilitation',90],['Guiding decision-making',85],['AI prototyping',92],['Designing AI products',85],['User research & validation',88],['UX & UI design',96],['Design systems',92],['Customer journeys',88],['Web accessibility',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d3"><h2 class="h3">Sectors & domains</h2><ul class="dchips">${['Energy','Finance','Insurance','Healthcare','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Clients"><div class="tr">${marq()}</div></section>${closer()}`,
 
