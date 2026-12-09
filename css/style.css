@@ -34,8 +34,8 @@ h1,h2,h3{margin:0;font-weight:300}
 .brand{display:flex;gap:28px;align-items:center;font-size:13px}
 .logo{display:inline-flex;color:var(--ink)}
 .logo .lg{height:56px;width:auto;display:block;overflow:visible}
-.logo .mark{transform-box:fill-box;transform-origin:center;transition:transform .7s var(--out)}
-.brand:hover .mark{transform:rotate(-12deg)}
+.logo .mark{transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.brand:hover .mark,.brand:focus-visible .mark{transform:scale(1.14)}
 .nav{margin-left:auto;display:flex;gap:28px;align-items:center;font-size:13px}
 .nav a{position:relative;color:var(--ink2);transition:color .3s}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--out)}
