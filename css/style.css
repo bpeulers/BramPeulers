@@ -573,3 +573,6 @@ html{transition:background-color .4s}
 .skills.sk1{grid-template-columns:minmax(0,1fr);margin-top:36px}
 .skills.sk1 h2{margin:0}
 @media (max-width:720px){.skills{grid-template-columns:minmax(0,1fr)}}
+/* bullets: effen stipjes in tekstkleur */
+.skills .dchips li::before{background:var(--ink)}
+.cx ul li::before{width:7px;height:7px;border-radius:50%;top:calc(.8em + 8px);left:5px;background:var(--ink)}
