@@ -390,7 +390,7 @@ const setTag=(sel,make)=>{ let el=document.head.querySelector(sel); if(!el){ el=
 const meta=(attr,key,val)=>setTag(`meta[${attr}="${key}"]`,()=>{const m=document.createElement('meta');m.setAttribute(attr,key);return m}).setAttribute('content',val);
 const link=(rel,hreflang,href)=>setTag(`link[rel="${rel}"]`+(hreflang?`[hreflang="${hreflang}"]`:''),()=>{const m=document.createElement('link');m.rel=rel;if(hreflang)m.hreflang=hreflang;return m}).href=href;
 function setHead(r,h){
-  const url=SITE+pathOf(LANG,h), img=SITE+'/og-image.jpg';
+  const url=SITE+pathOf(LANG,h), img=SITE+'/og-image-2612.jpg';
   document.title=r.full; meta('name','description',r.desc);
   link('canonical',null,url); link('alternate','nl',SITE+pathOf('nl',h)); link('alternate','en',SITE+pathOf('en',h)); link('alternate','x-default',SITE+pathOf('nl',h));
   meta('property','og:title',r.full); meta('property','og:description',r.desc); meta('property','og:url',url); meta('property','og:type',(r.c||r.a)?'article':'website');

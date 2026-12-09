@@ -149,6 +149,11 @@
       "source": "/en/cases/dak/",
       "destination": "/en/work/",
       "permanent": true
+    },
+    {
+      "source": "/og-image.jpg",
+      "destination": "/og-image-2612.jpg",
+      "permanent": true
     }
   ]
 }

@@ -4,7 +4,7 @@
 Voor elke pagina (NL + EN) en elke case wordt een echte HTML-pagina gemaakt met
 volledige tekst, titel, beschrijving, canonical, hreflang, Open Graph en
 structured data. Daarnaast: sitemap.xml, robots.txt, llms.txt, llms-full.txt,
-404.html en og-image.jpg.
+404.html en og-image-2612.jpg (statisch).
 
 Gebruik (vanuit de hoofdmap van de repository):
     pip install playwright && playwright install chromium
