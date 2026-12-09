@@ -568,4 +568,4 @@ html{transition:background-color .4s}
 :root[data-theme=dark] .skills .dchips li{background:rgba(255,255,255,.05)}
 .sbars{display:grid;grid-template-columns:minmax(0,max-content) minmax(64px,1fr);column-gap:22px;row-gap:22px;align-items:center;margin-top:20px!important}
 .sbars li{display:contents}
-.aprose .cvdl{margin:22px 0 26px}
+.aprose .cvdl{margin:24px 0 44px}
