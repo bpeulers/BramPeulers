@@ -6,7 +6,7 @@ const ICO={li:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none
 
 
 const DIMS=window.DIMS||{};
-const CLINK={'Essent':'essent','Achmea':'achmea','Centraal Beheer':'achmea','Eneco':'eneco-app','Oxxio':'eneco-app','Interpolis':'interpolis','de Volksbank':'sns','Univé':'unive','VGZ':'salut','KNVB':'mdt'};
+const CLINK={'Essent':'essent','Achmea':'achmea','Centraal Beheer':'achmea','Eneco':'eneco','Oxxio':'eneco','Interpolis':'interpolis','de Volksbank':'sns','Univé':'unive','VGZ':'salut'};
 const marq=()=>[...CLIENTS,...CLIENTS].map((c,i)=>CLINK[c]?`<a class="mq" href="#case-${CLINK[c]}" data-c="link"${i>=CLIENTS.length?' tabindex="-1" aria-hidden="true"':''}>${c}</a>`:`<span${i>=CLIENTS.length?' aria-hidden="true"':''}>${c}</span>`).join('');
 const CLIENTS=['Essent','Achmea','Eneco','Interpolis','Centraal Beheer','Rabobank','ABN AMRO','de Volksbank','Univé','VGZ','Aegon','PGGM','KNVB','UMC Utrecht','Energiedirect','Oxxio','Heijmans','Kempen'];
 const ext=u=>u?` href="${u}" target="_blank" rel="noopener"`:'';
@@ -17,11 +17,11 @@ nl:()=>{
 const CD=window.CASEDATA||[];
 const FEAT=[['essent','Energie-inzicht en betaalprocessen helder gemaakt in de Essent-omgeving: live meterdata, zonnepanelen en uitbetalingen.',['UX design','Prototyping','User research']],
  ['achmea','Eén generieke schademeldflow voor Centraal Beheer, Interpolis en FBTO — op web én in de native apps.',['Multi-brand','Design system','App & web']],
- ['eneco-app','Nieuwe app-producten voor Eneco en Oxxio, van dynamische tarieven tot de "app van de toekomst".',['App design','Multi-brand','UX-lab']],
+ ['eneco','App, websites en nieuwe proposities voor Eneco en Oxxio, van multimerk salesflows tot dynamic pricing en de "app van de toekomst".',['App design','Multi-brand','UX-lab']],
  ['ockto-ds','Eén centrale Figma-bibliotheek voor alle Ockto-ontwerpen: white-label, iOS, Android en dark mode.',['Design system','Figma','iOS & Android']]];
 const CASES=FEAT.map(([slug,short,tags])=>{const c=CD.find(x=>x.slug===slug)||{};return {slug,client:c.client,title:c.title,year:c.period,img:c.thumb,short,tags}}).filter(c=>c.client);
 const HOMECASES=CD.slice(0,5).map(c=>CASES.find(x=>x.slug===c.slug)||({slug:c.slug,client:c.client,title:c.title,year:c.period,img:c.thumb,short:clip(c.intro),tags:[]}));
-const HERO=[['2310-tussenstand-dashboard-3','eneco-app','Eneco — App team'],['2603-achmea-mockup','achmea','Achmea — Multimerk oplossingen'],['2310-oxxio','eneco-app','Oxxio — Dynamic pricing app'],['2611-essent-case','essent','Essent — Digitale klantreizen'],['2307-sns-large','sns','SNS — Redesign']];
+const HERO=[['2310-tussenstand-dashboard-3','eneco','Eneco — App & web'],['2603-achmea-mockup','achmea','Achmea — Multimerk oplossingen'],['2310-oxxio','eneco','Oxxio — Dynamic pricing app'],['2611-essent-case','essent','Essent — Digitale klantreizen'],['2307-sns-large','sns','SNS — Redesign']];
 const PF=[...CD.map(c=>[c.thumb,c.client,c.title,c.cat,'case:'+c.slug]),
  ['2402-knab','Knab','App concept','apps',''],
  ['2402-rabobank-intermediair-portal-1','Rabobank','Intermediair portal','portal','']];
@@ -131,9 +131,9 @@ about:()=>`
 <section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['Van idee naar getest prototype'])}</h2><p class="mute rv" style="margin:0 0 40px">Een indicatief traject van een paar weken. Elke opdracht is anders; het ritme blijft.</p>
  <ol class="steps">${['Week 1 · Samen scherp krijgen — workshop met team en beslissers: wat is het probleem, voor wie, en wanneer is het een succes?','Week 1–2 · Snel tastbaar maken — met AI meerdere richtingen bouwen als klikbaar prototype','Week 2–3 · Testen en kiezen — valideren met echte gebruikers en samen met beslissers een richting kiezen','Week 3–4 · Vastleggen en overdragen — het gekozen concept uitwerken, klaar voor development'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
 <section class="sec" style="padding-top:0"><div class="skills">
- <div class="rv"><h2 class="h3">Vaardigheden</h2><ul>${['Workshops & facilitatie','Begeleiden van besluitvorming','AI-prototyping','Ontwerpen van AI-producten','User research & validatie','UX & UI design','Design systems','Customer journeys','Webtoegankelijkheid'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv"><h2 class="h3">Vaardigheden</h2><ul class="sbars">${[['Workshops & facilitatie',90],['Begeleiden van besluitvorming',85],['AI-prototyping',92],['Ontwerpen van AI-producten',85],['User research & validatie',88],['UX & UI design',96],['Design systems',92],['Customer journeys',88],['Webtoegankelijkheid',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d3"><h2 class="h3">Sectoren & domeinen</h2><ul>${['Energie','Finance','Verzekeringen','Zorg','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv d3"><h2 class="h3">Sectoren & domeinen</h2><ul class="dchips">${['Energie','Finance','Verzekeringen','Zorg','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
@@ -186,11 +186,11 @@ en:()=>{
 const CD=window.CASEDATA_EN||window.CASEDATA||[];
 const FEAT=[['essent','Energy insight and payment processes made clear in the Essent environment: live meter data, solar panels and payouts.',['UX design','Prototyping','User research']],
  ['achmea','One generic claims flow for Centraal Beheer, Interpolis and FBTO — on the web and in the native apps.',['Multi-brand','Design system','App & web']],
- ['eneco-app','New app products for Eneco and Oxxio, from dynamic pricing to the "app of the future".',['App design','Multi-brand','UX lab']],
+ ['eneco','App, websites and new propositions for Eneco and Oxxio, from multi-brand sales flows to dynamic pricing and the "app of the future".',['App design','Multi-brand','UX lab']],
  ['ockto-ds','One central Figma library for all Ockto designs: white-label, iOS, Android and dark mode.',['Design system','Figma','iOS & Android']]];
 const CASES=FEAT.map(([slug,short,tags])=>{const c=CD.find(x=>x.slug===slug)||{};return {slug,client:c.client,title:c.title,year:c.period,img:c.thumb,short,tags}}).filter(c=>c.client);
 const HOMECASES=CD.slice(0,5).map(c=>CASES.find(x=>x.slug===c.slug)||({slug:c.slug,client:c.client,title:c.title,year:c.period,img:c.thumb,short:clip(c.intro),tags:[]}));
-const HERO=[['2310-tussenstand-dashboard-3','eneco-app','Eneco — App team'],['2603-achmea-mockup','achmea','Achmea — Multi-brand solutions'],['2310-oxxio','eneco-app','Oxxio — Dynamic pricing app'],['2611-essent-case','essent','Essent — Digital customer journeys'],['2307-sns-large','sns','SNS — Redesign']];
+const HERO=[['2310-tussenstand-dashboard-3','eneco','Eneco — App & web'],['2603-achmea-mockup','achmea','Achmea — Multi-brand solutions'],['2310-oxxio','eneco','Oxxio — Dynamic pricing app'],['2611-essent-case','essent','Essent — Digital customer journeys'],['2307-sns-large','sns','SNS — Redesign']];
 const PF=[...CD.map(c=>[c.thumb,c.client,c.title,c.cat,'case:'+c.slug]),
  ['2402-knab','Knab','App concept','apps',''],
  ['2402-rabobank-intermediair-portal-1','Rabobank','Intermediary portal','portal','']];
@@ -300,9 +300,9 @@ about:()=>`
 <section class="sec" style="padding-top:0"><h2 class="h2" style="margin-bottom:20px">${L(['From idea to tested prototype'])}</h2><p class="mute rv" style="margin:0 0 40px">An indicative track of a few weeks. Every assignment is different; the rhythm stays the same.</p>
  <ol class="steps">${['Week 1 · Getting sharp together — workshop with team and decision-makers: what is the problem, for whom, and when is it a success?','Week 1–2 · Making it tangible fast — using AI to build several directions as a clickable prototype','Week 2–3 · Testing and choosing — validating with real users and choosing a direction together with decision-makers','Week 3–4 · Capturing and handing over — working out the chosen concept, ready for development'].map(s=>`<li class="rv">${s}</li>`).join('')}</ol></section>
 <section class="sec" style="padding-top:0"><div class="skills">
- <div class="rv"><h2 class="h3">Skills</h2><ul>${['Workshops & facilitation','Guiding decision-making','AI prototyping','Designing AI products','User research & validation','UX & UI design','Design systems','Customer journeys','Web accessibility'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv"><h2 class="h3">Skills</h2><ul class="sbars">${[['Workshops & facilitation',90],['Guiding decision-making',85],['AI prototyping',92],['Designing AI products',85],['User research & validation',88],['UX & UI design',96],['Design systems',92],['Customer journeys',88],['Web accessibility',80]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
  <div class="rv d2"><h2 class="h3">Tools</h2><ul class="sbars">${[['Figma / FigJam',94],['Claude',94],['Sketch',94],['InDesign',94],['Photoshop',78],['PowerPoint',78],['InVision',82],['Illustrator',82],['WordPress',82],['HTML, CSS',55]].map(([n,v])=>`<li><span>${n}</span><i style="--v:${v}%"></i></li>`).join('')}</ul></div>
- <div class="rv d3"><h2 class="h3">Sectors & domains</h2><ul>${['Energy','Finance','Insurance','Healthcare','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
+ <div class="rv d3"><h2 class="h3">Sectors & domains</h2><ul class="dchips">${['Energy','Finance','Insurance','Healthcare','E-commerce','Retail'].map(s=>`<li>${s}</li>`).join('')}</ul></div>
 </div></section>
 <section class="marq" aria-label="Clients"><div class="tr">${marq()}</div></section>${closer()}`,
 
@@ -553,7 +553,7 @@ setInterval(clock,20000);
 /* ---------- router + transitions ---------- */
 function resolve(){
   const rt=route(); setLang(rt.l); const h=rt.h;
-  if(h.startsWith('case-')){ const AL={eneco:'eneco-app',ockto:'ockto-ds'}; const sl=AL[h.slice(5)]||h.slice(5); const c=CD.find(x=>x.slug===sl); if(c) return {key:'portfolio',h:'case-'+c.slug,c,html:V.case(c),title:c.client+' — '+c.title,full:c.client+': '+c.title+(LANG==='en'?' — UX case study':' — UX-case')+' | Bram Peulers',desc:clip((LANG==='en'?c.client+' case study by freelance product designer Bram Peulers. ':c.client+'-case van freelance product designer Bram Peulers. ')+c.intro)}; }
+  if(h.startsWith('case-')){ const AL={'eneco-app':'eneco','eneco-np':'eneco','eneco-retail':'eneco',ockto:'ockto-ds'}; const sl=AL[h.slice(5)]||h.slice(5); const c=CD.find(x=>x.slug===sl); if(c) return {key:'portfolio',h:'case-'+c.slug,c,html:V.case(c),title:c.client+' — '+c.title,full:c.client+': '+c.title+(LANG==='en'?' — UX case study':' — UX-case')+' | Bram Peulers',desc:clip((LANG==='en'?c.client+' case study by freelance product designer Bram Peulers. ':c.client+'-case van freelance product designer Bram Peulers. ')+c.intro)}; }
   if(h.startsWith('art-')){ const a=ARTS.find(x=>x.slug===h.slice(4)); if(a) return {key:'artikelen',h,a,html:V.art(a),title:a.title,full:a.title+' | Bram Peulers',desc:clip(a.summary+' '+a.body)}; }
   const k=V[h]&&h!=='case'&&h!=='art'?h:'home';
   return {key:k,h:k,html:V[k](),title:S.titles[k],full:FULL[LANG][k]||S.titles[k]+' — Bram Peulers',desc:META[LANG][k]};

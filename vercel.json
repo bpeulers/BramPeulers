@@ -49,6 +49,106 @@
       "source": "/en/portfolio/",
       "destination": "/en/work/",
       "permanent": true
+    },
+    {
+      "source": "/cases/eneco-app",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/eneco-app/",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-app",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-app/",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/eneco-np",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/eneco-np/",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-np",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-np/",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/eneco-retail",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/eneco-retail/",
+      "destination": "/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-retail",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/eneco-retail/",
+      "destination": "/en/cases/eneco/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/mdt",
+      "destination": "/werk/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/mdt/",
+      "destination": "/werk/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/mdt",
+      "destination": "/en/work/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/mdt/",
+      "destination": "/en/work/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/dak",
+      "destination": "/werk/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/dak/",
+      "destination": "/werk/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/dak",
+      "destination": "/en/work/",
+      "permanent": true
+    },
+    {
+      "source": "/en/cases/dak/",
+      "destination": "/en/work/",
+      "permanent": true
     }
   ]
 }

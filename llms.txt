@@ -21,11 +21,9 @@
 - [Essent — Digital customer journeys I Use & I Pay](https://www.brampeulers.com/en/cases/essent/): UX designer, 2026 – present.
 - [Achmea — Multi-brand solutions](https://www.brampeulers.com/en/cases/achmea/): UX designer, 2025 – 2026.
 - [Interpolis — Online team](https://www.brampeulers.com/en/cases/interpolis/): UX designer, 2024 – 2025.
-- [Eneco — New Propositions team](https://www.brampeulers.com/en/cases/eneco-np/): Product designer, 2024.
+- [Eneco — App, websites & new propositions](https://www.brampeulers.com/en/cases/eneco/): Product designer, 2023 – 2024.
 - [SNS — Redesign](https://www.brampeulers.com/en/cases/sns/): UX / UI designer, 2022 – 2023.
-- [Eneco — App team](https://www.brampeulers.com/en/cases/eneco-app/): Product designer, 2023.
 - [Univé — Digital products](https://www.brampeulers.com/en/cases/unive/): UX designer, 2022.
-- [Eneco — Retail websites](https://www.brampeulers.com/en/cases/eneco-retail/): UX designer, 2023.
 - [Ockto — Design system](https://www.brampeulers.com/en/cases/ockto-ds/): UX designer, 2022.
 - [ASN Bank — Platform ‘Zo maakt geld gelukkig’](https://www.brampeulers.com/en/cases/asn/): UX designer, 2021 – 2022.
 - [Triodos — Mortgage journey](https://www.brampeulers.com/en/cases/triodos/): UX/UI designer, 2020.
@@ -34,8 +32,6 @@
 - [Van Gelder — E-commerce platform](https://www.brampeulers.com/en/cases/vangelder/): UX designer, 2017.
 - [Salut (VGZ) — App design](https://www.brampeulers.com/en/cases/salut/): Visual designer, 2020.
 - [Ockto — App design](https://www.brampeulers.com/en/cases/ockto-app/): UX designer, 2022.
-- [DAK — Mortgage portal](https://www.brampeulers.com/en/cases/dak/): UX designer, 2020 – 2021.
-- [MDT Sport — New brand identity and website](https://www.brampeulers.com/en/cases/mdt/): Visual designer, 2020.
 
 ## Articles
 - [From Figma to AI prototype: testing faster with real customers](https://www.brampeulers.com/en/articles/prototype-figma-ai/): How to turn a Figma design into a working prototype with AI and test it with real customers. Using the Essent prototype as an example.

@@ -112,21 +112,41 @@ As a UX designer I organise brainstorm sessions with stakeholders, design interf
 The biggest challenge in our team at Interpolis is turning business wishes into concrete designs that our developers can build. Testing and optimising existing products also plays an essential role. Together with stakeholders we regularly go back to the drawing board to refine and improve designs.
 
 
-## Eneco — New Propositions team
+## Eneco — App, websites & new propositions
 
-URL: https://www.brampeulers.com/en/cases/eneco-np/
-Role: Product designer · Period: 2024
+URL: https://www.brampeulers.com/en/cases/eneco/
+Role: Product designer · Period: 2023 – 2024
 
-As a product designer I am part of Eneco’s New Propositions team. This team works on new products such as dynamic pricing and smart charging. I focus on developing and marketing new products for both app and web.
+Between 2023 and 2024 I worked for Eneco, and with that also for Oxxio and WoonEnergie. First on the retail websites, then in the app team and finally in the New Propositions team. Three teams, one common thread: multi-brand design on Eneco’s design system, so components are reusable and scalable across all brands and channels.
 
-My role as a product designer is to organise brainstorms with stakeholders, create designs for web and app and then hand them over to the development teams. Evolving Eneco’s design systems also plays an important role, so that all components and screens in the app share the same look & feel and most components are reusable and scalable across all brands and digital channels.
+### My role
+I organised brainstorms and sessions with stakeholders, marketers and product owners, created designs and prototypes for web and app and handed them over to the development teams. Along the way I helped evolve Eneco’s design systems so everything shared the same look & feel.
 
-The biggest challenge in this team is translating business wishes into concrete designs that our developers then build. Testing and optimising existing products also matters, and together with stakeholders we often go back to the drawing board to improve designs.
+### Retail websites: one platform, three brands
+Eneco built a multi-label Digital Experience Platform (DXP) to develop sales products for Eneco, Oxxio and WoonEnergie. I designed, among others, the sales flow, the affiliate flow, the urgent-switch flow and the renewal flow, to serve new and existing customers as well as possible. In sessions with stakeholders we set the goals, mapped customer needs and presented the results of UX research.
 
-Eneco projects I was involved in:
-- Project 1: Retail websites
-- Project 2: App team
-- Project 3: New Propositions team
+Once agreed with the business, I handed the designs over in refinement sessions and gave feedback during the build. The result is live on eneco.nl and oxxio.nl.
+
+### App team: from dynamic pricing to the app of the future
+In the app team I worked on new products for the Eneco and Oxxio apps, built on the app design system. Multi-brand designs, tested in the UX lab.
+
+### Dynamic pricing
+Dynamic pricing is a new theme within Eneco and stands for dynamic energy contracts. When I joined the app team the product was still in its infancy, and it is up to my fellow UX designers and me to take it to the next level. Together with marketers and the product owner I organise meetings in which stakeholders think along about the design and the prototypes are presented. In these sessions we define the overall product goals, map customer needs and test prototypes in the UX lab.
+
+### App design system
+For our products we use Eneco’s app design system as much as possible. This creates uniformity across platforms (websites and apps). It also lets designers and developers work together faster, because they speak the same language.
+
+### App of the future
+With the ‘app of the future’ concept we want to bring two Eneco apps together (the regular app and the dynamic pricing app). This prototype is meant to inspire and to kick off the discussion about a new app.
+At the same time we want to make important updates in this new concept, such as a new structure (more layering), a new onboarding (clean & simple), the use of smart content and a new look & feel. The concept is currently in the research phase, and several features are already on the development backlog.
+
+### Oxxio
+Oxxio is part of Eneco. Most products for app and web are set up as multi-brand, so they are available to both Eneco and Oxxio customers. Below is the Oxxio dynamic pricing app we worked on as a team.
+
+### New Propositions team
+In 2024 I moved to the New Propositions team, which develops new products such as dynamic pricing and smart charging, for both app and web.
+
+The biggest challenge: translating business wishes into concrete designs developers can build. And keep testing and improving existing products, often going back to the drawing board together with stakeholders.
 
 
 ## SNS — Redesign
@@ -162,32 +182,6 @@ Not only the photography but also the illustration style was overhauled. We want
 SNS 4.0 is now live, and with that the project is complete. I’m proud to have laid the foundation for the new SNS brand identity as a visual designer. Curious? Take a look at SNSbank.nl.
 
 
-## Eneco — App team
-
-URL: https://www.brampeulers.com/en/cases/eneco-app/
-Role: Product designer · Period: 2023
-
-At Eneco I work as a product designer in the app team, developing new products for the app. Eneco’s app design system is connected to this, so that all components and screens in the app share the same look & feel and most components are reusable and scalable across all brands and digital channels. My role is to organise brainstorms with stakeholders, create multi-label designs for the Eneco apps and hand them over to the development teams.
-
-### Dynamic pricing
-Dynamic pricing is a new theme within Eneco and stands for dynamic energy contracts. When I joined the app team the product was still in its infancy, and it is up to my fellow UX designers and me to take it to the next level. Together with marketers and the product owner I organise meetings in which stakeholders think along about the design and the prototypes are presented. In these sessions we define the overall product goals, map customer needs and test prototypes in the UX lab.
-
-### App design system
-For our products we use Eneco’s app design system as much as possible. This creates uniformity across platforms (websites and apps). It also lets designers and developers work together faster, because they speak the same language.
-
-### App of the future
-With the ‘app of the future’ concept we want to bring two Eneco apps together (the regular app and the dynamic pricing app). This prototype is meant to inspire and to kick off the discussion about a new app.
-At the same time we want to make important updates in this new concept, such as a new structure (more layering), a new onboarding (clean & simple), the use of smart content and a new look & feel. The concept is currently in the research phase, and several features are already on the development backlog.
-
-### Oxxio
-The Oxxio brand is part of Eneco. Most of the products we deliver for the app and the retail websites are set up as multi-brand, so they are made available to both Eneco and Oxxio customers. Below is a visual of the Oxxio dynamic pricing app we worked on as a team, which will launch soon.
-
-Eneco projects I was involved in:
-- Project 1: Retail websites
-- Project 2: App team
-- Project 3: New Propositions team
-
-
 ## Univé — Digital products
 
 URL: https://www.brampeulers.com/en/cases/unive/
@@ -212,25 +206,6 @@ The main UX goals of the project:
 
 ### The result
 For this concept we used the Univé brand identity. We started by designing a low-fidelity concept (rough sketches). We then developed the final concept into a high-fidelity clickable prototype in Figma, to be built later and tested with the target group.
-
-
-## Eneco — Retail websites
-
-URL: https://www.brampeulers.com/en/cases/eneco-retail/
-Role: UX designer · Period: 2023
-
-Commissioned by Eneco, I was involved in building a multi-label Digital Experience Platform (DXP). This platform makes it possible to develop sales products for the Eneco, Oxxio and WoonEnergie brands. Eneco’s design system was connected to it, so that all products share the same look & feel and most components are reusable and scalable across all brands and digital channels. My role as a UX designer was to create multi-label designs for various (sales) flows and hand them over to the development teams.
-
-### Case
-The DXP products I designed for include the sales flow, the affiliate flow, the urgent-switch flow and the renewal flow, to serve new and existing customers as well as possible. Together with marketers and the product owner I organised meetings in which stakeholders could think along about the design and the prototypes were presented. In these sessions the overall project goals were defined, customer needs were mapped and the results of UX research were presented. For the products we used Eneco’s design system as much as possible.
-
-### The result
-Once the designs had been agreed with stakeholders and the business, it was my job to hand them over to the development teams. This happened in refinement sessions. Then the build could start, and I gave feedback on it from my role as a designer. The first products are now live, and you can see the result of my work on www.eneco.nl and www.oxxio.nl.
-
-Eneco projects I was involved in:
-- Project 1: Retail websites
-- Project 2: App team
-- Project 3: New Propositions team
 
 
 ## Ockto — Design system
@@ -416,47 +391,6 @@ Thanks to designing the app in Figma, everyone at Ockto now has access to the de
 
 ### Finally
 I’m very happy with the end result, in which we can continue developing both Android and iOS screens from one Figma project. The big advantage is that everything is transparent and developers are always up to date with the latest designs.
-
-
-## DAK — Mortgage portal
-
-URL: https://www.brampeulers.com/en/cases/dak/
-Role: UX designer · Period: 2020 – 2021
-
-DAK Intermediairscollectief is a collective of and for 1,500 independent advisers in insurance, mortgages and loans. DAK asked Yellowtail Conclusion to develop an online mortgage environment for processing mortgage applications faster, more easily and above all more smartly. The goal was to build a complete tool that would be simple to use and contain all the functionality intermediaries and advisers need to manage their mortgages. In this case you can read how we approached it.
-
-### Case
-While developing the mid-office system, we took into account the wishes of both mortgage advisers and mortgage underwriters. Together with the advisers, the underwriters and our project group, we spent several months optimising the workflow. Using a customer journey and expert interviews, we jointly determined what the product had to do, and also how it could stand out from existing software on the market. The intuitive use of the software means advisers and underwriters can get to work with it quickly and easily. This resulted in a user-friendly and innovative design.
-
-### The process
-The project consisted of the following phases: the brainstorm phase, the design phase and the build phase. I was involved as a UX designer in every phase and could apply my knowledge and skills.
-The brainstorm phase was mainly about gathering background knowledge, organising interviews with experts (advisers and underwriters), setting KPIs and benchmarking inside and outside the market. In the creative meetings we had stakeholders actively think along and come up with ideas for the new platform.
-In the design phase we worked on the design through co-creation sessions. The design focused mainly on desktop, because all users process mortgages from their laptop or PC. While designing, the project group mainly considered how to help users as much as possible and make things as easy as possible for them. Components therefore had to be user-friendly and intuitive. We also gave all components their own look & feel.
-In the build phase I was involved as a UX designer in presenting my designs, explaining my choices and handing my designs over to the development team (through reviews, refinements and sprints).
-
-### Finally
-The new platform is now live and is used by underwriters and mortgage advisers. It was a challenging project for me, because I could apply my skills as a consultant, UX designer and visual designer.
-
-
-## MDT Sport — New brand identity and website
-
-URL: https://www.brampeulers.com/en/cases/mdt/
-Role: Visual designer · Period: 2020
-
-MDT is a national programme of the Dutch Ministry of Health, Welfare and Sport and four major sports federations. MDT stands for Maatschappelijke DienstTijd (Social Community Service) and is a journey of discovery for young people towards the best version of themselves: a chance to discover their talents, be meaningful, meet new people and make choices for the future. MDT Sport focuses on the sports sector, in collaboration with the KNVB (football), KNKV (korfball), NeVoBo (volleyball) and KNLTB (tennis).
-
-### Case
-Anneleen and Michel had a fresh, colourful look & feel in mind that would convey dynamism. That is why we chose ‘slanted’ graphic elements to suggest movement, and a modern colour palette (with blue and yellow as primary tones). This look & feel returns in all brand products (such as stationery, document templates, the website and social media).
-
-### Highlights
-- Building the website
-- Secure environment for sports clubs
-- Developing a new brand identity
-- Applying the brand identity to new products
-
-### Finally
-Project leaders Anneleen Ypma – Diedering and Michel Hofstede asked me to create a platform that would appeal to a broad, young target group. On the platform, young people should be inspired by other MDT participants and then be able to sign up easily for the MDT Sport programme.
-With moving images, playful graphic elements and an energetic look & feel, we believe we can appeal to young people! Curious? Visit the website at mdtsport.nl.
 
 
 ## Article: From Figma to AI prototype: testing faster with real customers

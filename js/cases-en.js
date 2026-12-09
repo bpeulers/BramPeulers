@@ -33,18 +33,28 @@ window.CASEDATA_EN=[
  ['t','<p>The biggest challenge in our team at Interpolis is turning business wishes into concrete designs that our developers can build. Testing and optimising existing products also plays an essential role. Together with stakeholders we regularly go back to the drawing board to refine and improve designs.</p>','23']
  ]},
 
-{slug:'eneco-np',client:'Eneco',title:'New Propositions team',role:'Product designer',period:'2024',cat:'apps',thumb:'2405-eneco1-1',
- intro:'As a product designer I am part of Eneco’s New Propositions team. This team works on new products such as dynamic pricing and smart charging. I focus on developing and marketing new products for both app and web.',
+{slug:'eneco',client:'Eneco',title:'App, websites & new propositions',role:'Product designer',period:'2023 – 2024',cat:'apps web',thumb:'2310-tussenstand-dashboard-3',
+ intro:'Between 2023 and 2024 I worked for Eneco, and with that also for Oxxio and WoonEnergie. First on the retail websites, then in the app team and finally in the New Propositions team. Three teams, one common thread: multi-brand design on Eneco’s design system, so components are reusable and scalable across all brands and channels.',
  blocks:[
+ ['s',['2310-2-2','2310-brand-style-1','2310-3-2','2310-screens','2310-3','2310-5-1','2310-4-2']],
+ ['t','<h2>My role</h2><p>I organised brainstorms and sessions with stakeholders, marketers and product owners, created designs and prototypes for web and app and handed them over to the development teams. Along the way I helped evolve Eneco’s design systems so everything shared the same look &amp; feel.</p>','23'],
+ ['i',['2306-eneco4'],1],
+ ['t','<h2>Retail websites: one platform, three brands</h2><p>Eneco built a multi-label Digital Experience Platform (DXP) to develop sales products for Eneco, Oxxio and WoonEnergie. I designed, among others, the sales flow, the affiliate flow, the urgent-switch flow and the renewal flow, to serve new and existing customers as well as possible. In sessions with stakeholders we set the goals, mapped customer needs and presented the results of UX research.</p>','23'],
+ ['i',['2306-en-1-2-spoed-home','2306-en-1-7-a-aanbod','2306-en-1-2-b-welke-energie'],3],
+ ['t','<p>Once agreed with the business, I handed the designs over in refinement sessions and gave feedback during the build. The result is live on <a href="https://www.eneco.nl" target="_blank" rel="noopener">eneco.nl</a> and <a href="https://www.oxxio.nl" target="_blank" rel="noopener">oxxio.nl</a>.</p>','23'],
+ ['i',['2306-ox-0-1-a-home','2306-ox-1-8-a-aanbod','2306-ox-1-2-affiliate-landing-page-s'],3],
+ ['t','<h2>App team: from dynamic pricing to the app of the future</h2><p>In the app team I worked on new products for the Eneco and Oxxio apps, built on the app design system. Multi-brand designs, tested in the UX lab.</p>','23'],
+ ['c',[['2310-dp','Dynamic pricing','Dynamic pricing is a new theme within Eneco and stands for dynamic energy contracts. When I joined the app team the product was still in its infancy, and it is up to my fellow UX designers and me to take it to the next level. Together with marketers and the product owner I organise meetings in which stakeholders think along about the design and the prototypes are presented. In these sessions we define the overall product goals, map customer needs and test prototypes in the UX lab.'],
+   ['2310-schermafbeelding-2024-01-11-om-08-54-39','App design system','For our products we use Eneco’s app design system as much as possible. This creates uniformity across platforms (websites and apps). It also lets designers and developers work together faster, because they speak the same language.'],
+   ['2310-app-of-the-future','App of the future','With the ‘app of the future’ concept we want to bring two Eneco apps together (the regular app and the dynamic pricing app). This prototype is meant to inspire and to kick off the discussion about a new app.<br>At the same time we want to make important updates in this new concept, such as a new structure (more layering), a new onboarding (clean &amp; simple), the use of smart content and a new look &amp; feel. The concept is currently in the research phase, and several features are already on the development backlog.']]],
+ ['t','<h2>Oxxio</h2><p>Oxxio is part of Eneco. Most products for app and web are set up as multi-brand, so they are available to both Eneco and Oxxio customers. Below is the Oxxio dynamic pricing app we worked on as a team.</p>','23'],
+ ['s',['2310-2-1','2310-3-1','2310-brand-style-3','2310-4-1','2310-5','2310-6','2310-mockups','2310-screens-1','2310-oxxio']],
+ ['t','<h2>New Propositions team</h2><p>In 2024 I moved to the New Propositions team, which develops new products such as dynamic pricing and smart charging, for both app and web.</p>','23'],
  ['s',['2405-eneco3','2405-eneco4']],
- ['t','<p>My role as a product designer is to organise brainstorms with stakeholders, create designs for web and app and then hand them over to the development teams. Evolving Eneco’s design systems also plays an important role, so that all components and screens in the app share the same look &amp; feel and most components are reusable and scalable across all brands and digital channels.</p>','23'],
  ['i',['2405-eneco2'],1],
- ['t','<p>The biggest challenge in this team is translating business wishes into concrete designs that our developers then build. Testing and optimising existing products also matters, and together with stakeholders we often go back to the drawing board to improve designs.</p>','23'],
- ['i',['2405-smart-watches-e1717177410935'],1],
- ['t','<p>Eneco projects I was involved in:</p><ul><li>Project 1: <a href="#case-eneco-retail">Retail websites</a></li><li>Project 2: <a href="#case-eneco-app">App team</a></li><li>Project 3: <a href="#case-eneco-np">New Propositions team</a></li></ul>','23'],
- ['i',['2405-eneco1'],1]
+ ['t','<p>The biggest challenge: translating business wishes into concrete designs developers can build. And keep testing and improving existing products, often going back to the drawing board together with stakeholders.</p>','23'],
+ ['i',['2405-smart-watches-e1717177410935'],1]
  ]},
-
 {slug:'sns',client:'SNS',title:'Redesign',role:'UX / UI designer',period:'2022 – 2023',cat:'web brand',thumb:'2307-sns-home',
  intro:'During SNS’s digital restyling, the website, the app and the customer environments got a makeover in line with the bank’s new direction. Here I explain step by step how I approached this project together with a UX colleague. A great project I carried out while working for de Volksbank.',
  blocks:[
@@ -60,18 +70,6 @@ window.CASEDATA_EN=[
  ['t','<h2>Finally</h2><p><i>SNS 4.0 is now live, and with that the project is complete. I’m proud to have laid the foundation for the new SNS brand identity as a visual designer. Curious? Take a look at <a href="https://www.snsbank.nl" target="_blank" rel="noopener">SNSbank.nl</a>.</i></p>','34']
  ]},
 
-{slug:'eneco-app',client:'Eneco',title:'App team',role:'Product designer',period:'2023',cat:'apps',thumb:'2310-tussenstand-dashboard-3',
- intro:'At Eneco I work as a product designer in the app team, developing new products for the app. Eneco’s app design system is connected to this, so that all components and screens in the app share the same look &amp; feel and most components are reusable and scalable across all brands and digital channels. My role is to organise brainstorms with stakeholders, create multi-label designs for the Eneco apps and hand them over to the development teams.',
- blocks:[
- ['s',['2310-2-2','2310-brand-style-1','2310-3-2','2310-screens','2310-3','2310-5-1','2310-4-2']],
- ['c',[['2310-dp','Dynamic pricing','Dynamic pricing is a new theme within Eneco and stands for dynamic energy contracts. When I joined the app team the product was still in its infancy, and it is up to my fellow UX designers and me to take it to the next level. Together with marketers and the product owner I organise meetings in which stakeholders think along about the design and the prototypes are presented. In these sessions we define the overall product goals, map customer needs and test prototypes in the UX lab.'],
-   ['2310-schermafbeelding-2024-01-11-om-08-54-39','App design system','For our products we use Eneco’s app design system as much as possible. This creates uniformity across platforms (websites and apps). It also lets designers and developers work together faster, because they speak the same language.'],
-   ['2310-app-of-the-future','App of the future','With the ‘app of the future’ concept we want to bring two Eneco apps together (the regular app and the dynamic pricing app). This prototype is meant to inspire and to kick off the discussion about a new app.<br>At the same time we want to make important updates in this new concept, such as a new structure (more layering), a new onboarding (clean &amp; simple), the use of smart content and a new look &amp; feel. The concept is currently in the research phase, and several features are already on the development backlog.']]],
- ['t','<h2>Oxxio</h2><p>The Oxxio brand is part of Eneco. Most of the products we deliver for the app and the retail websites are set up as multi-brand, so they are made available to both Eneco and Oxxio customers. Below is a visual of the Oxxio dynamic pricing app we worked on as a team, which will launch soon.</p>','23'],
- ['s',['2310-2-1','2310-3-1','2310-brand-style-3','2310-4-1','2310-5','2310-6','2310-mockups','2310-screens-1','2310-oxxio']],
- ['t','<p>Eneco projects I was involved in:</p><ul><li>Project 1: <a href="#case-eneco-retail">Retail websites</a></li><li>Project 2: <a href="#case-eneco-app">App team</a></li><li>Project 3: <a href="#case-eneco-np">New Propositions team</a></li></ul>','23']
- ]},
-
 {slug:'unive',client:'Univé',title:'Digital products',role:'UX designer',period:'2022',cat:'web',thumb:'2212-unive-imac',
  intro:'Together with Yellowtail Conclusion I worked on a number of new (digital) products for Univé during a discovery project. The first product is about applying for term life insurance and the second about disability insurance. Univé wanted tools that let visitors see what their financial situation would be in the event of death or incapacity for work.',
  blocks:[
@@ -82,17 +80,6 @@ window.CASEDATA_EN=[
  ['s',['2306-2','2306-3','2306-brand-style','2306-4','2306-5','2306-6','2306-screens']],
  ['t','<h2>The result</h2><p>For this concept we used the Univé brand identity. We started by designing a low-fidelity concept (rough sketches). We then developed the final concept into a high-fidelity clickable prototype in Figma, to be built later and tested with the target group.</p>','1'],
  ['i',['2212-2-0-landing-orv','2212-2-8-orv-resultaat'],2]
- ]},
-
-{slug:'eneco-retail',client:'Eneco',title:'Retail websites',role:'UX designer',period:'2023',cat:'web',thumb:'2306-eneco2',
- intro:'Commissioned by Eneco, I was involved in building a multi-label Digital Experience Platform (DXP). This platform makes it possible to develop sales products for the Eneco, Oxxio and WoonEnergie brands. Eneco’s design system was connected to it, so that all products share the same look &amp; feel and most components are reusable and scalable across all brands and digital channels. My role as a UX designer was to create multi-label designs for various (sales) flows and hand them over to the development teams.',
- blocks:[
- ['i',['2306-eneco4'],1],
- ['t','<h2>Case</h2><p>The DXP products I designed for include the sales flow, the affiliate flow, the urgent-switch flow and the renewal flow, to serve new and existing customers as well as possible. Together with marketers and the product owner I organised meetings in which stakeholders could think along about the design and the prototypes were presented. In these sessions the overall project goals were defined, customer needs were mapped and the results of UX research were presented. For the products we used Eneco’s design system as much as possible.</p>','1'],
- ['i',['2306-en-1-2-spoed-home','2306-en-1-7-a-aanbod','2306-en-1-2-b-welke-energie'],3],
- ['t','<h2>The result</h2><p>Once the designs had been agreed with stakeholders and the business, it was my job to hand them over to the development teams. This happened in refinement sessions. Then the build could start, and I gave feedback on it from my role as a designer. The first products are now live, and you can see the result of my work on <a href="https://www.eneco.nl" target="_blank" rel="noopener">www.eneco.nl</a> and <a href="https://www.oxxio.nl" target="_blank" rel="noopener">www.oxxio.nl</a>.</p>','1'],
- ['i',['2306-ox-0-1-a-home','2306-ox-1-8-a-aanbod','2306-ox-1-2-affiliate-landing-page-s'],3],
- ['t','<p>Eneco projects I was involved in:</p><ul><li>Project 1: <a href="#case-eneco-retail">Retail websites</a></li><li>Project 2: <a href="#case-eneco-app">App team</a></li><li>Project 3: <a href="#case-eneco-np">New Propositions team</a></li></ul>','1']
  ]},
 
 {slug:'ockto-ds',client:'Ockto',title:'Design system',role:'UX designer',period:'2022',cat:'ds',thumb:'2208-design-system-ockto-2x',
@@ -184,27 +171,5 @@ window.CASEDATA_EN=[
  ['t','<h2>The result</h2><p>Thanks to designing the app in Figma, everyone at Ockto now has access to the designs, and it offers a number of other benefits:</p><ul><li>easily switching between designs for light mode, dark mode, iOS, Android or white-label apps</li><li>consistency across all digital channels</li><li>adapting and creating designs faster</li><li>finding the right information faster</li><li>efficient alignment between designers, information analysts and developers.</li></ul>','1'],
  ['i',['2206-2-1-5-select-bank','2211-collectpage-scraping','2211-send-data-consent-selected-1'],3],
  ['t','<h2>Finally</h2><p><i>I’m very happy with the end result, in which we can continue developing both Android and iOS screens from one Figma project. The big advantage is that everything is transparent and developers are always up to date with the latest designs.</i></p>','34']
- ]},
-
-{slug:'dak',client:'DAK',title:'Mortgage portal',role:'UX designer',period:'2020 – 2021',cat:'portal',thumb:'2108-dak-macbook',
- intro:'DAK Intermediairscollectief is a collective of and for 1,500 independent advisers in insurance, mortgages and loans. DAK asked Yellowtail Conclusion to develop an online mortgage environment for processing mortgage applications faster, more easily and above all more smartly. The goal was to build a complete tool that would be simple to use and contain all the functionality intermediaries and advisers need to manage their mortgages. In this case you can read how we approached it.',
- blocks:[
- ['i',['2211-dak-macbook'],1],
- ['t','<h2>Case</h2><p>While developing the mid-office system, we took into account the wishes of both mortgage advisers and mortgage underwriters. Together with the advisers, the underwriters and our project group, we spent several months optimising the workflow. Using a customer journey and expert interviews, we jointly determined what the product had to do, and also how it could stand out from existing software on the market. The intuitive use of the software means advisers and underwriters can get to work with it quickly and easily. This resulted in a user-friendly and innovative design.</p>','1'],
- ['s',['2211-c-1-tasks-hover','2211-f-2-messages']],
- ['t','<h2>The process</h2><p>The project consisted of the following phases: the brainstorm phase, the design phase and the build phase. I was involved as a UX designer in every phase and could apply my knowledge and skills.</p><p>The <strong>brainstorm phase</strong> was mainly about gathering background knowledge, organising interviews with experts (advisers and underwriters), setting KPIs and benchmarking inside and outside the market. In the creative meetings we had stakeholders actively think along and come up with ideas for the new platform.</p><p>In the <strong>design phase</strong> we worked on the design through co-creation sessions. The design focused mainly on desktop, because all users process mortgages from their laptop or PC. While designing, the project group mainly considered how to help users as much as possible and make things as easy as possible for them. Components therefore had to be user-friendly and intuitive. We also gave all components their own look &amp; feel.</p><p>In the <strong>build phase</strong> I was involved as a UX designer in presenting my designs, explaining my choices and handing my designs over to the development team (through reviews, refinements and sprints).</p>','1'],
- ['s',['2211-c-3-tasks-new-task-filled-date-picker','2211-g-4-information-rentetarieven']],
- ['t','<h2>Finally</h2><p><i>The new platform is now live and is used by underwriters and mortgage advisers. It was a challenging project for me, because I could apply my skills as a consultant, UX designer and visual designer.</i></p>','34'],
- ['s',['2211-ui-elements-overview-2x','2211-03-typography-2x']]
- ]},
-
-{slug:'mdt',client:'MDT Sport',title:'New brand identity and website',role:'Visual designer',period:'2020',cat:'brand',thumb:'2011-mdtsport',
- intro:'MDT is a national programme of the Dutch Ministry of Health, Welfare and Sport and four major sports federations. MDT stands for Maatschappelijke DienstTijd (Social Community Service) and is a journey of discovery for young people towards the best version of themselves: a chance to discover their talents, be meaningful, meet new people and make choices for the future. MDT Sport focuses on the sports sector, in collaboration with the KNVB (football), KNKV (korfball), NeVoBo (volleyball) and KNLTB (tennis).',
- blocks:[
- ['i',['2011-mdt'],1],
- ['t','<h2>Case</h2><p>Anneleen and Michel had a fresh, colourful look &amp; feel in mind that would convey dynamism. That is why we chose ‘slanted’ graphic elements to suggest movement, and a modern colour palette (with blue and yellow as primary tones). This look &amp; feel returns in all brand products (such as stationery, document templates, the website and social media).</p>','1'],
- ['i',['2011-mdt2-e1605383258546'],1],
- ['t','<h2>Highlights</h2><ul><li>Building the website</li><li>Secure environment for sports clubs</li><li>Developing a new brand identity</li><li>Applying the brand identity to new products</li></ul>','12'],
- ['t','<h2>Finally</h2><p><em>Project leaders Anneleen Ypma – Diedering and Michel Hofstede asked me to create a platform that would appeal to a broad, young target group. On the platform, young people should be inspired by other MDT participants and then be able to sign up easily for the MDT Sport programme.</em></p><p><em>With moving images, playful graphic elements and an energetic look &amp; feel, we believe we can appeal to young people! Curious? Visit the website at <a href="https://www.mdtsport.nl" target="_blank" rel="noopener">mdtsport.nl</a>.</em></p>','1']
  ]}
 ];
