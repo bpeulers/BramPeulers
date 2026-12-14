@@ -50,7 +50,7 @@ const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data
 const V={
 home:()=>`
 <section class="hero">
-  <h1 class="h1 split-in">${L(['Senior Product Designer.','Van UX-strategie tot AI-prototype,','getest met echte gebruikers en','<span class="grad">begeleid tot in development</span>.'])}</h1>
+  <h1 class="h1 split-in">${L(['Senior UX Designer.','Strategie, ontwerp','en <span class="grad">AI-prototypes</span>.'])}</h1>
   <div class="facts">
     <p class="avail rv"><i aria-hidden="true"></i>Beschikbaar: 1 april 2027</p>
     <div class="rv d1"><span class="label">Rol</span>Product designer</div>
@@ -219,7 +219,7 @@ const card=(c,i)=>`<a class="card rv ${i%2?'d2':''}" href="#case-${c.slug}" data
 const V={
 home:()=>`
 <section class="hero">
-  <h1 class="h1 split-in">${L(['Senior Product Designer.','From UX strategy to AI prototype,','tested with real users and','<span class="grad">guided all the way into development</span>.'])}</h1>
+  <h1 class="h1 split-in">${L(['Senior UX Designer.','Strategy, design','and <span class="grad">AI prototypes</span>.'])}</h1>
   <div class="facts">
     <p class="avail rv"><i aria-hidden="true"></i>Available: 1 April 2027</p>
     <div class="rv d1"><span class="label">Role</span>Product designer</div>
@@ -372,12 +372,12 @@ const pathOf=(l,h)=>{ const p=h.startsWith('case-')?'cases/'+h.slice(5):h.starts
 const hl=r=>pathOf(LANG,r);
 const fixLinks=root=>{ root.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href'); if(h.length>1) a.setAttribute('href',hl(h.slice(1)))}); };
 const META={
- nl:{home:'Freelance senior product designer (UX/UI) uit Amersfoort. Van UX-strategie tot AI-prototype, getest met echte gebruikers en begeleid tot in development. 15 jaar ervaring, beschikbaar vanaf april 2027.',
+ nl:{home:'Freelance senior product designer (UX/UI) uit Amersfoort. Strategie, ontwerp en AI-prototypes, getest met echte gebruikers. 15 jaar ervaring, beschikbaar vanaf april 2027.',
   portfolio:'Bekijk UX/UI-cases van Bram Peulers voor Essent, Achmea, Eneco, Interpolis, SNS en meer: apps, websites, klantomgevingen en design systems.',
   artikelen:'Praktische artikelen over UX-design, prototypen met AI, usability-testen met echte klanten en design systems. Door freelance product designer Bram Peulers.',
   about:'Bram Peulers is freelance senior product designer uit Amersfoort met 15 jaar ervaring in energie, finance, verzekeringen en zorg. Voor sprints en lange trajecten.',
   contact:'Op zoek naar een freelance product designer of UX designer? Neem contact op met Bram Peulers uit Amersfoort. Werkzaam in heel Nederland, op locatie en remote.'},
- en:{home:'Freelance senior product designer (UX/UI) based in Amersfoort, the Netherlands. From UX strategy to AI prototype, tested with real users and guided into development. 15 years of experience.',
+ en:{home:'Freelance senior product designer (UX/UI) based in Amersfoort, the Netherlands. Strategy, design and AI prototypes, tested with real users. 15 years of experience.',
   portfolio:'See UX/UI case studies by Bram Peulers for Essent, Achmea, Eneco, Interpolis, SNS and more: apps, websites, customer portals and design systems.',
   artikelen:'Practical articles on UX design, prototyping with AI, usability testing with real customers and design systems. By freelance product designer Bram Peulers.',
   about:'Bram Peulers is a freelance senior product designer based in Amersfoort with 15 years of experience in energy, finance, insurance and healthcare.',
