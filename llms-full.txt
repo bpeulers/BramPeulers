@@ -58,44 +58,45 @@ From analysis to delivery I work closely with product owners, developers and sta
 URL: https://www.brampeulers.com/en/cases/achmea/
 Role: UX designer · Period: 2025 – 2026
 
-At Achmea I work as a UX designer on a complex and strategic programme: redesigning the claims journey for customers of the organisation’s main brands, Centraal Beheer, Interpolis and FBTO. Where brand-specific solutions used to be the norm, we are now building a multi-label, generic base flow that every brand can use. I design solutions for both the web and the native apps.
+At Achmea I worked as a UX designer on a complex and strategic programme: redesigning the claims journey for customers of its three largest brands, Centraal Beheer, Interpolis and FBTO. Where each brand used to have its own solution, we built one generic base flow that every brand can use, on the web and in the native apps.
 
-As a UX designer within Achmea Generic, I am responsible for both the strategic frameworks and the detailed design.
-### Strategic & conceptual UX work
+### Claims – one flow for three brands
+Within Achmea Generic I was responsible for both the strategic frameworks and the detailed design of the new claims flow.
+### My work:
 - Designing end-to-end claims flows for web and app
-- Translating business goals into scalable UX designs
-- Safeguarding brand needs across channels
-### Stakeholder management
-- Active alignment with stakeholders from Centraal Beheer, Interpolis and FBTO
-- Guiding critical discussions about brand positioning, tone of voice, functional choices and priorities
-- Creating alignment in an environment with diverse interests
-### Cross-functional collaboration
-- Close collaboration with designers, developers, architects and product owners
-- Translating designs into feasible backlog items
-- Continuously testing design decisions on technical feasibility and scalability
-### Integration with the Achmea Mobile & Web Design System (AMDS)
-- Active contribution to the Achmea Design System (AMDS), for both web and app
+- Translating business goals into scalable UX solutions
+- Designing generic flows that can be configured per brand
+- Safeguarding the brand experience of Centraal Beheer, Interpolis and FBTO
+- Prototyping and validating with users, stakeholders and development
+The goal: one clear, scalable claims experience that still feels like the customer’s own insurer.
+
+### Design system – AMDS
+Alongside the flows I actively contributed to the Achmea Mobile & Web Design System (AMDS), for both web and app.
+### My work:
 - Developing and validating components and patterns that work across labels
 - Safeguarding consistency, accessibility and reusability across platforms
+- Aligning with designers and developers on new and existing components
+The challenge: designing components that work for three brands, without any brand losing its own identity.
 
 ### Complexity & challenges
-This programme is marked by a high degree of complexity.
-- Multiple brands mean multiple interests and different brand strategies
+The programme involved a high degree of complexity.
+- Multiple brands meant multiple interests and diverging brand strategies
 - The claims experience directly affects customer satisfaction, reputation and operational efficiency
-- Stakeholders are critical and highly involved, which demands clear reasoning and persuasiveness
-- Technical dependencies and existing architecture limit design freedom and call for well-considered, realistic solutions
-This dynamic is exactly where the core of my role lies: giving direction, creating structure and substantiating choices.
+- Stakeholders were critical and closely involved, which called for clear reasoning and persuasiveness
+- Technical dependencies and the existing architecture called for well-considered, realistic solutions
+That dynamic was the core of my role: giving direction, bringing structure and backing up choices.
 
-### Approach
-The approach is iterative, with continuous alignment between UX, brand and technology.
-- Analysis of existing web and app journeys, data and customer feedback
-- Co-creation with brand teams to surface brand-specific requirements
+### Approach & collaboration
+From analysis to delivery I worked closely with designers, developers, architects and product owners, and with stakeholders from all three brands. I guided critical discussions on brand positioning, tone of voice, functional choices and priorities, and created alignment in an environment with diverging interests.
+- Analysing existing web and app journeys, data and customer feedback
+- Co-creating with the brand teams to make brand-specific requirements visible
 - Designing generic flows that can be configured per label
-- Validation together with development and further development within AMDS
+- Translating designs into feasible backlog items
+- Validating with development and evolving the work within AMDS
 ### Results & impact
-- A generic, cross-channel claims solution for web and app
-- Clear UX frameworks for multi-label use within Achmea
-- A stronger and extended Achmea Design System
+- A generic claims solution for web and app
+- Clear UX frameworks for multi-label applications within Achmea
+- A stronger, extended Achmea Design System
 - Better alignment between brands, product and development
 - A scalable foundation for future modules within the generic architecture
 
