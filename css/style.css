@@ -576,3 +576,18 @@ html{transition:background-color .4s}
 /* bullets: effen stipjes in tekstkleur */
 .skills .dchips li::before{background:var(--ink);width:5px;height:5px}
 .cx ul li::before{width:5px;height:5px;border-radius:50%;top:calc(.8em + 9px);left:6px;background:var(--ink)}
+/* contactpagina in opbouw van demerkenstudio.nl */
+.cme{display:flex;align-items:center;gap:16px;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.cme img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:none}
+.cme b{display:block;font:400 clamp(20px,1.8vw,24px)/1.2 var(--serif);letter-spacing:-.01em}
+.cme span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.kg2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);row-gap:clamp(36px,4vw,64px);align-items:start;min-height:0}
+.kg2 .clinks{margin-top:0}
+.kg2 .form{grid-column:1/-1;margin-top:0;padding:clamp(32px,4vw,60px);gap:34px 36px}
+.kg2 .form .label{font-size:12px}
+.kg2 .form input,.kg2 .form select,.kg2 .form textarea{font-size:18px;padding:14px 0}
+.kg2 .form textarea{min-height:220px}
+.kg2 .form .btn{padding:16px 30px;font-size:15px}
+@media (max-width:900px){.kg2{grid-template-columns:minmax(0,1fr)}.kg2 .form{grid-template-columns:minmax(0,1fr)}}
+.kg2 .clinks{width:100%;max-width:none;justify-self:stretch;align-self:start}
+.kg2 .kft{grid-column:1/-1;margin:clamp(8px,2vw,24px) 0 calc(-1 * clamp(12px,2vw,36px))}

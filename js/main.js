@@ -2,7 +2,7 @@
 {
 const MAIL='info@demerkenstudio.nl';
 const LI='https://www.linkedin.com/in/brampeulers/', DR='https://www.dribbble.com/brampeulers';
-const ICO={li:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1.1-2.6 2.5-2.6s2.3 1 2.3 2.6v3.5"/></svg>',dr:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8.2 3.9c3.4 4.3 5.9 9.6 7.3 15.7M3.3 10.2c5.2.3 10.2-.9 14.5-3.9M5.6 18.4c3.3-4.6 8.6-6.4 15.2-5.1"/></svg>',ml:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>'};
+const ICO={ph:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.5 4-2 1.3a11 11 0 0 0 6.5 6.5l1.3-2 4 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>',li:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="M8 10.5V16.5M8 7.6v.01M11.5 16.5v-6M11.5 13c0-1.6 1.1-2.6 2.5-2.6s2.3 1 2.3 2.6v3.5"/></svg>',dr:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8.2 3.9c3.4 4.3 5.9 9.6 7.3 15.7M3.3 10.2c5.2.3 10.2-.9 14.5-3.9M5.6 18.4c3.3-4.6 8.6-6.4 15.2-5.1"/></svg>',ml:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>'};
 
 
 const DIMS=window.DIMS||{};
@@ -139,15 +139,17 @@ about:()=>`
 <section class="marq" aria-label="Opdrachtgevers"><div class="tr">${marq()}</div></section>${closer()}`,
 
 contact:()=>`
-<section class="kgrid">
- <div><h1 class="h1">${L(['Laten we iets','bouwen dat','<span class="grad">werkt</span>.'])}</h1>
- <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Een idee, een team dat vastzit of een concept dat nog ontworpen moet worden? Plan een vrijblijvend gesprek. Binnen een paar weken heb je iets tastbaars om te testen.</p>
- <div class="clinks rv d3"><span class="label">Direct contact</span>
+<section class="kgrid kg2">
+ <div class="kintro"><h1 class="h1">${L(['Laten we iets','bouwen dat','<span class="grad">werkt</span>.'])}</h1>
+ <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">Een idee, een team dat vastzit of een concept dat nog ontworpen moet worden? Plan een vrijblijvend gesprek. Binnen een paar weken heb je iets tastbaars om te testen.</p></div>
+ <div class="clinks rv d3"><div class="cme"><img src="/media/2612-bram-portret-home-bw5.webp" alt="Portret van Bram Peulers" width="88" height="88" decoding="async"><div><b>Bram Peulers</b><span>Freelance senior UX designer</span></div></div><span class="label">Direct contact</span>
   <span class="cloc">Amersfoort · heel Nederland &amp; remote</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
+  <a class="ulink icl" style="align-self:flex-start" href="tel:+31630731062">${ICO.ph}Telefoon — 06 30 73 10 62</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
- </div></div>
+ </div>
+ <h2 class="h2 kft">${L(['Stuur me een <span class="grad">bericht</span>'])}</h2>
  <form class="form rv d2" id="form" novalidate>
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Naam</span><input name="n" id="f-n" required placeholder="Je naam" autocomplete="name"></label>
@@ -309,15 +311,17 @@ about:()=>`
 <section class="marq" aria-label="Clients"><div class="tr">${marq()}</div></section>${closer()}`,
 
 contact:()=>`
-<section class="kgrid">
- <div><h1 class="h1">${L(['Let’s build','something that','<span class="grad">works</span>.'])}</h1>
- <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">An idea, a team that’s stuck or a concept that still needs to be designed? Schedule a no-obligation call. Within a few weeks you’ll have something tangible to test.</p>
- <div class="clinks rv d3"><span class="label">Direct contact</span>
+<section class="kgrid kg2">
+ <div class="kintro"><h1 class="h1">${L(['Let’s build','something that','<span class="grad">works</span>.'])}</h1>
+ <p class="lead rv d2" style="color:var(--ink2);font-size:16px;max-width:30em;margin-top:28px">An idea, a team that’s stuck or a concept that still needs to be designed? Schedule a no-obligation call. Within a few weeks you’ll have something tangible to test.</p></div>
+ <div class="clinks rv d3"><div class="cme"><img src="/media/2612-bram-portret-home-bw5.webp" alt="Portrait of Bram Peulers" width="88" height="88" decoding="async"><div><b>Bram Peulers</b><span>Freelance senior UX designer</span></div></div><span class="label">Direct contact</span>
   <span class="cloc">Amersfoort · across the Netherlands &amp; remote</span>
   <a class="ulink icl" style="align-self:flex-start" href="mailto:info@demerkenstudio.nl">${ICO.ml}E-mail — info@demerkenstudio.nl</a>
+  <a class="ulink icl" style="align-self:flex-start" href="tel:+31630731062">${ICO.ph}Phone — 06 30 73 10 62</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(LI)}>${ICO.li}LinkedIn — linkedin.com/in/brampeulers ↗</a>
   <a class="ulink icl" style="align-self:flex-start"${ext(DR)}>${ICO.dr}Dribbble — dribbble.com/brampeulers ↗</a>
- </div></div>
+ </div>
+ <h2 class="h2 kft">${L(['Send me a <span class="grad">message</span>'])}</h2>
  <form class="form rv d2" id="form" novalidate>
   <input type="text" name="_honey" id="f-h" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <label><span class="label">Name</span><input name="n" id="f-n" required placeholder="Your name" autocomplete="name"></label>
