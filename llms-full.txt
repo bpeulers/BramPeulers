@@ -106,11 +106,21 @@ From analysis to delivery I worked closely with designers, developers, architect
 URL: https://www.brampeulers.com/en/cases/interpolis/
 Role: UX designer · Period: 2024 – 2025
 
-As a UX designer I am part of the Interpolis Online team. This team works on new online products and solutions for Interpolis customers and prospects. I focus on developing and marketing new products for both web and app.
+At Interpolis I worked as a UX designer in the Online team. The team developed new online products and solutions for Interpolis customers and prospects, for both web and app. I translated business wishes into clear designs and helped evolve the Interpolis design system.
 
-As a UX designer I organise brainstorm sessions with stakeholders, design interfaces for web and app and hand them over to the development teams. I also play an important role in evolving the Interpolis design system, so that all components and screens in the app keep a consistent look & feel. This keeps most elements reusable and scalable across all brands and digital channels.
+### Online team – new products for web and app
+Within the Online team I worked on developing and launching new products for customers and prospects.
+### My work:
+- Organising brainstorm sessions with stakeholders
+- Designing interfaces for web and app
+- Handing designs over to the development teams
+- Testing and optimising existing products
+The goal: bring new products from idea to working solution, quickly and carefully.
 
-The biggest challenge in our team at Interpolis is turning business wishes into concrete designs that our developers can build. Testing and optimising existing products also plays an essential role. Together with stakeholders we regularly go back to the drawing board to refine and improve designs.
+### Design system
+I also played a key role in evolving the Interpolis design system. That kept every component and screen in the app consistent in look & feel, and made most elements reusable and scalable across brands and digital channels.
+### Complexity & challenges
+The biggest challenge was turning business wishes into concrete designs our developers could build. Together with stakeholders we regularly went back to the drawing board to refine and improve the designs.
 
 
 ## Eneco — App, websites & new propositions
@@ -155,32 +165,35 @@ The biggest challenge: translating business wishes into concrete designs develop
 URL: https://www.brampeulers.com/en/cases/sns/
 Role: UX / UI designer · Period: 2022 – 2023
 
-During SNS’s digital restyling, the website, the app and the customer environments got a makeover in line with the bank’s new direction. Here I explain step by step how I approached this project together with a UX colleague. A great project I carried out while working for de Volksbank.
+During the digital restyling of SNS, the website, the app and the customer portals got a makeover in line with the bank’s new direction. Together with a UX colleague I laid the foundation for the new digital brand style. A great project I carried out while working at de Volksbank.
 
 ### People first. Then money.
-SNS wants to move from a traditional bank to a bank with an entrepreneurial character. The bank is in the middle of an important repositioning, shifting from ‘cosy families’ to ‘people with dreams and ambitions who want to move forward’. You see this repositioning not only in the offline campaigns, but especially digitally as well.
-The new campaign puts people first, and money second. The new pay-off is therefore ‘People first. Then money.’ With this campaign SNS wants to reach a new target group, the so-called ‘upwardly mobile’: young people (18 to 35) who are career- and status-oriented and looking for new ways to earn money.
+SNS wanted to move from a traditional bank to a bank with an entrepreneurial character. It was in the middle of a repositioning: from ‘cosy families’ to ‘people with dreams and ambitions who want to move forward’. That shift had to be visible not only offline, but digitally too.
+The new campaign put people first, and money second. With the pay-off ‘People first. Then money.’ SNS wanted to reach a new audience: young people aged 18 to 35 who are career- and status-driven and look for new ways to earn money.
+The goal: a digital look & feel that tells this new story, on every channel.
 
-### Freedom in our design choices
-In a large organisation like SNS, rolling out a new brand identity is a complex and lengthy process. Fortunately the enthusiasm for the new look & feel was tangible within the organisation, and we were given a lot of freedom in our design choices. That made it a pleasure to work on as a designer. Apart from the SNS logo and the recognisable SNS purple, we were allowed to change everything, as long as the components and the structure of the website in the backend stayed the same.
-A big advantage that let us launch the new design quickly and efficiently across channels was that the bank works with the Volksbank Design System (VDS). Components, typefaces, buttons, colours, grids, styles and guidelines are defined centrally in this environment. Because the whole organisation works with this system, products are built consistently and the user experience is coherent. It also means you can roll out a design from one central place.
+### Design principles & freedom
+Rolling out a new brand style in a large organisation is a complex, lengthy process. Fortunately the enthusiasm was tangible and we got a lot of freedom. Apart from the logo and the recognisable SNS purple we could change everything, as long as the components and backend structure stayed the same.
+Up front we set design principles. The new style had to be clear, flexible, dynamic and fun, and accessible to all users according to WCAG 2.1, at least level AA: readable text and buttons, enough contrast and easy to navigate for people with a visual impairment.
+Because the bank works with the Volksbank Design System (VDS), where components, fonts, colours, grids and guidelines are defined centrally, we could roll out the new design quickly and consistently across all channels.
 
-### Design principles
-Before we started restyling the channels, we defined a set of design principles. The new digital look & feel had to reflect these core values: clear, straightforward, flexible, dynamic and fun. Another requirement was that our designs had to be accessible to all users and meet WCAG 2.1, at least at level AA. That means, for example, that texts and buttons must be easy to read, that there is sufficient contrast between text and background colours, and that people with a visual impairment can navigate through it as well.
+### A new visual style
+The new style had to tell a story on its own, with people’s growth at the centre instead of financial side issues.
+### My work:
+- Defining the typography: Dunbar Tall for headings, the calm and readable Mulish for body text
+- Designing coloured highlights behind the titles (lilac, salmon pink and light blue) that depict growth
+- Extending the colour palette: recognisable SNS purple in menu and footer, complemented by fresh pastel backgrounds
+- Introducing a distinctive rectangular style and a striking call-to-action colour, the ‘melon colour’
+- Moving from traditional to dynamic, urban photography and a distinctive illustration style
+The challenge: a fresh, expressive style that stands out from other banks, without losing the familiar SNS feeling.
 
-### New visual style
-The new SNS visual style had to tell a story of its own, putting personal growth at the centre rather than the financial details. That is why we built our design around an expressive photographic style, bold typefaces and fresh pastel tones, with the shading behind the titles representing growth bars. On top of that we added a distinctive rectangular style and a striking call-to-action colour (the ‘melon colour’, as we call it).
-Early in the project we defined the fonts. Most importantly, we wanted a bold typeface for the headings and a highly readable typeface for body text. For the headings we chose Dunbar Tall, a characterful typeface that fits the new design direction for SNS well. Behind the titles we even added coloured shading (lilac, salmon pink and light blue) to represent people’s growth. To keep this lively new style calm, we chose the serene Mulish for body text: a Google font that reads well on any device and in any browser.
-
-### Colour palette
-The new colour palette had to feel fresh while conveying the ‘new’ SNS feeling. That meant the recognisable SNS purple had to return, for example in the menu bar and the footer. But because we didn’t want the palette to become too purple, we extended it with pastel tones (salmon pink, baby blue, lilac and light yellow) that we mainly use as background colours.
-
-### From traditional to dynamic photography
-A picture says more than a thousand words, so photography is in fact one of the most important changes in the new style. It instantly sets the mood. We moved from traditional photography to dynamic, urban-style photography. No longer the average Dutch person (Bart), but the positive and sporty Yara. You see this style throughout the website.
-Not only the photography but also the illustration style was overhauled. We wanted a recognisable illustrative style that would set SNS apart from other banks.
-
-### Finally
-SNS 4.0 is now live, and with that the project is complete. I’m proud to have laid the foundation for the new SNS brand identity as a visual designer. Curious? Take a look at SNSbank.nl.
+### From Bart to Yara
+A picture often says more than a thousand words, which is why photography was one of the biggest changes. No longer the average Dutch person (Bart), but the positive and sporty Yara now features throughout the website.
+### Results & impact
+- A new digital brand style for website, app and customer portals
+- An accessible design according to WCAG 2.1 AA
+- Fast, consistent roll-out via the Volksbank Design System
+SNS 4.0 is now live. I’m proud that as a visual designer I laid the foundation of the new brand style. Take a look at SNSbank.nl.
 
 
 ## Univé — Digital products
@@ -188,25 +201,22 @@ SNS 4.0 is now live, and with that the project is complete. I’m proud to have 
 URL: https://www.brampeulers.com/en/cases/unive/
 Role: UX designer · Period: 2022
 
-Together with Yellowtail Conclusion I worked on a number of new (digital) products for Univé during a discovery project. The first product is about applying for term life insurance and the second about disability insurance. Univé wanted tools that let visitors see what their financial situation would be in the event of death or incapacity for work.
+Together with Yellowtail Conclusion I worked on new digital products for Univé during a discovery project: applying for term life insurance and for disability insurance. Univé wanted tools that let visitors see what their financial situation would be in case of death or disability.
 
-### Case
-Yellowtail organised the co-creation sessions in which stakeholders could think along about the design and the prototypes were presented. In these sessions the overall project goals were defined and customer needs were mapped.
-The main UX goals of the project:
-### Goal 1: Focus on user experience
-- Offer ease of use
-- Reduce the number of steps
-- Provide guidance at the right moments
-- Reduce content
-### Goal 2: Focus on navigation
-- Large buttons
-- Clear steps
-- Keep it simple
-### Goal 3: Easy access to an adviser
-- Be able to get in touch anytime, anywhere
+### Co-creation & goals
+Yellowtail organised co-creation sessions in which stakeholders helped shape the design and in which we presented the prototypes. Together we set the goals and mapped the customer needs.
+### The main UX goals:
+- Ease of use: fewer steps, less content and guidance at the right moments
+- Clear navigation: large buttons, clear steps and keeping it simple
+- Easy access to an adviser, anytime and anywhere
+The goal: make a difficult topic like death or disability understandable and approachable.
 
-### The result
-For this concept we used the Univé brand identity. We started by designing a low-fidelity concept (rough sketches). We then developed the final concept into a high-fidelity clickable prototype in Figma, to be built later and tested with the target group.
+### Approach & result
+- Gathering goals and customer needs in co-creation sessions
+- Designing a low-fidelity concept with rough sketches
+- Working it out into a high-fidelity clickable prototype in Figma, in Univé’s brand style
+- Preparing for build and testing with the target audience
+The result: a detailed, clickable concept for two new digital products, ready to be built and tested.
 
 
 ## Ockto — Design system
@@ -214,21 +224,30 @@ For this concept we used the Univé brand identity. We started by designing a lo
 URL: https://www.brampeulers.com/en/cases/ockto-ds/
 Role: UX designer · Period: 2022
 
-With the Ockto app you retrieve personal data from government bodies (such as the Tax Administration or the UWV). You may need this data when applying for a mortgage, renting a home or leasing a car. The app makes sure this happens digitally and securely, so you can share your data with the right parties in no time. Ockto asked me to develop a design system in Figma that acts as a central source and is linked to all of the app’s designs.
+The Ockto app lets you retrieve personal data from government bodies such as the Tax Administration or the UWV. You need that data when applying for a mortgage, renting a home or leasing a car. Ockto asked me to build a design system in Figma that acts as a single source and is linked to all of the app’s designs.
 
-### Case
-The Ockto Design System is a central place describing components, graphic styles and UX elements such as colours, fonts, buttons, forms, headers, footers and logos. This digital library in Figma is linked to all Ockto designs. Besides the general Ockto elements, the library also covers white-label apps, iOS and Android components and dark mode.
+### One central library in Figma
+Ockto moved from Sketch and Zeplin to Figma. I took care of the full migration and built a new design system from scratch.
+### My work:
+- Setting up a central library with colours, fonts, buttons, forms, headers, footers and logos
+- Designing components for iOS and Android
+- Supporting white label apps and dark mode
+- Linking the library to all of Ockto’s designs
+The goal: a single source of truth for designers, information analysts and developers.
 
-> “Our company recently migrated from Sketch/Zeplin to Figma as our design tool. De Merkenstudio took care of the entire migration, including a complete design system and streamlined designs across both app platforms. Our team really enjoys working with Figma!
+> “Our company recently migrated from Sketch/Zeplin to Figma as its design tool. De Merkenstudio took care of the entire migration, including a complete design system and streamlined designs across both app platforms. Our team really enjoys working with Figma!
 > We also regularly bring in De Merkenstudio for mobile app designs of new features. I find the sessions with Bram very pleasant. Bram is strong at translating our requirements into mobile designs and has a good eye for our product and vision.
-> I can also always turn to him with questions about using Figma, certain design considerations or small changes to our design system. In short, a really great collaboration with De Merkenstudio!”
+> I can also always turn to him with questions about using Figma, design considerations or small changes to our design system. In short, a really great collaboration with De Merkenstudio!”
 > — Martine Laan – Ockto
 
-### The result
-Creating a design system for Ockto brings many benefits, such as: consistency across all digital channels, managing components and elements, maintaining templates and style guides from one library, adapting and creating designs faster, finding the right information faster, and more efficient alignment between designers, information analysts and developers.
+### Results & impact
+- Consistency across all digital channels
+- Components, templates and style guides managed from one library
+- Faster adjustments and new screen designs
+- Finding the right information faster
+- More efficient alignment between designers, information analysts and developers
 
-### Finally
-I’m a big fan of design systems. By capturing all graphic elements and components in a central library, you create a consistent user experience across all channels and enable design and development teams to work together efficiently. But setting up such a system properly is often a big job. That’s why I’m proud that we managed to create a new design system for Ockto from scratch.
+I’m a big fan of design systems. They create a consistent user experience and let design and development work together efficiently. But setting one up properly is often a big job, so I’m proud we built a new design system for Ockto from scratch.
 
 
 ## ASN Bank — Platform ‘Zo maakt geld gelukkig’
@@ -236,23 +255,27 @@ I’m a big fan of design systems. By capturing all graphic elements and compone
 URL: https://www.brampeulers.com/en/cases/asn/
 Role: UX designer · Period: 2021 – 2022
 
-Zo maakt geld gelukkig (‘This is how money makes you happy’) is ASN Bank’s digital inspiration platform. On the platform, visitors find articles, blogs and videos about how money makes you happy. My goal as a UX designer was to upgrade the existing, static platform into a dynamic and inspiring content platform. In this case you can read how I approached that while working for de Volksbank.
+Zo maakt geld gelukkig (This is how money makes you happy) is ASN Bank’s digital inspiration platform, with articles, blogs and videos about how money can make you happy. As a UX designer I was asked to upgrade the static platform into a dynamic, inspiring content platform. I carried out this project while working at de Volksbank.
 
-### Case
-‘Visitors should be more inspired on the platform’ and ‘we want to show our sustainable side more’. Two comments from stakeholders that capture the main goals of this project. In the brainstorm sessions I organised, we set the following KPIs:
+### More inspiration, more sustainability
+‘Visitors should be inspired more’ and ‘we want to show our sustainable side more’: two stakeholder comments that sum up the core of this project. In brainstorm sessions I organised, we set the KPIs together:
 - More engagement with the brand
 - A higher NPS score
-- More visitors and customers directed to the platform
-We had a good starting point (the existing platform that was already live) and plenty of data to dive into. The project was mainly about optimising the current platform, which made it a great challenge for me as a UX designer.
+- More visitors and customers to the platform
+The goal: optimise the existing platform, using the data from the current platform as a solid starting point.
 
-### The process
-The project consisted of the following phases: the brainstorm phase, the design phase and the build phase. I was involved as a UX designer in every phase and could apply my knowledge and skills.
-The brainstorm phase was mainly about gathering background knowledge, organising a target group analysis, setting KPIs and benchmarking inside and outside the market. In the creative meetings I had stakeholders actively think along and come up with ideas for the new platform.
-In the design phase I worked out three scenarios: from scenario A (minimal impact for development) to scenario C (maximum impact for development). In the end we jointly chose scenario B, because it fitted the backlog of the retail team that would ultimately develop the designs. The designs covered various pages, such as the landing page and article pages, which I designed for different devices (mobile, tablet and desktop). While designing, the project group mainly considered how to inspire users as much as possible. We gave existing components a new look & feel (the breadcrumbs, cards and main navigation) or designed them from scratch (hero image, highlight block and full-width image).
-In the build phase I was involved as a UX designer in presenting my designs, explaining my choices and handing my designs over to the development team (through reviews, refinements and sprints). Documenting the components and my design choices was also part of this phase.
+### Approach & collaboration
+As a UX designer I was involved in every phase, from the first brainstorm to the handover to development.
+- Brainstorm phase: gathering background knowledge, audience analysis, setting KPIs and benchmarking inside and outside the market. Stakeholders actively contributed ideas.
+- Design phase: three scenarios, from minimal (A) to maximal (C) impact on development. Together we chose scenario B, because it fitted the backlog of the retail team.
+- Designing for every device: landing pages and article pages for mobile, tablet and desktop. Existing components got a new look & feel and I designed new components from scratch.
+- Build phase: presenting designs, explaining choices and handing over to the development team through reviews, refinements and sprints, including component documentation.
 
-### Finally
-The new ‘Zo maakt geld gelukkig’ platform is currently being built by the retail team and is not yet live. It was a challenging project for me, because I could apply my skills as a consultant, UX designer and visual designer.
+### Results & impact
+- A dynamic, inspiring design for the new platform
+- Renewed and new components, documented for development
+- A realistic scenario that fitted the retail team’s backlog
+The new platform was then built by the retail team. A challenging project in which I could combine my skills as a consultant, UX designer and visual designer.
 
 
 ## Triodos — Mortgage journey
@@ -260,27 +283,29 @@ The new ‘Zo maakt geld gelukkig’ platform is currently being built by the re
 URL: https://www.brampeulers.com/en/cases/triodos/
 Role: UX/UI designer · Period: 2020
 
-Commissioned by Yellowtail Conclusion, I worked on the new online mortgage journey for Triodos. Their previous journey was badly outdated: it had a long onboarding process, information was hard to find and the ‘Triodos feeling’ was missing. On top of that, it wasn’t responsive. Plenty of work to do. A nice bonus was that Triodos was rolling out a new visual identity at the time, so we were able to use and develop that new style in the new mortgage journey.
+Commissioned by Yellowtail Conclusion, I worked on Triodos Bank’s new mortgage journey. The previous version was badly outdated: a long onboarding, information that was hard to find, not responsive, and the ‘Triodos feeling’ was missing. A nice bonus: Triodos was rolling out a new visual identity at the time, which we could use and develop further.
 
-### Process
-The goals of this project were to modernise the mortgage journey, map customer needs and define customer journeys and personas. Together with a consultant and another UX designer from Yellowtail, we organised co-creation sessions in which stakeholders could think along about the design and we could present the prototypes.
+### A modern mortgage journey
+Together with a consultant and a UX colleague from Yellowtail I organised co-creation sessions in which stakeholders helped shape the design and in which we presented prototypes.
+### My work:
+- Mapping customer needs
+- Defining customer journeys and personas
+- Designing a low-fidelity concept (interaction design)
+- Working it out into a high-fidelity prototype
+The goal: modernise the mortgage journey and bring back the Triodos feeling.
 
-### UX design goals
-These were the main UX goals:
-### Goal 1: Improve the user experience
-- Offer ease of use
-- Reduce the number of steps
-- Provide guidance at the right moments
-- Reduce content
-### Goal 2: Mobile-first design
-- Large buttons
-- Clear steps
-- Keep it simple
-### Goal 3: Easy access to an adviser
-- Be able to get in touch anytime, anywhere
+### UX goals
+- Better user experience: ease of use, fewer steps, less content and guidance at the right moments
+- Mobile first: large buttons, clear steps and keeping it simple
+- Easy contact: reaching an adviser anytime and anywhere
 
-### The result
-For this concept we used Triodos Bank’s new style. We started by designing a low-fidelity concept (interaction design). In one of the workshops we had the group of stakeholders think along about these concepts. We then developed the final concept into a high-fidelity prototype, to be built later and tested with the target group. An important requirement was that the new style had to evoke a ‘sense of sustainability’. We aimed to achieve this through photography and green tones. We also tried to improve the user experience by making the journey feel less like a ‘form’, using clear CTA buttons and applying micro-animations.
+### Complexity & challenges
+A key requirement was that the new style had to evoke a feeling of sustainability. At the same time, a mortgage application, with all its steps and conditions, had to feel as little like a form as possible.
+### Results & impact
+- A mortgage journey in Triodos’ new style, with photography and green tones
+- Less of a form feeling thanks to clear steps and CTA buttons
+- Micro-animations that make the experience more pleasant
+- A high-fidelity prototype, ready to be built and tested with the target audience
 
 
 ## De Hypotheker — Mortgage file
@@ -288,27 +313,28 @@ For this concept we used Triodos Bank’s new style. We started by designing a l
 URL: https://www.brampeulers.com/en/cases/hypotheker/
 Role: Visual designer · Period: 2020
 
-Commissioned by Yellowtail Conclusion, I worked on a mortgage file environment for customers of De Hypotheker. The previous version was outdated and not responsive. A nice bonus was that De Hypotheker was rolling out a new visual identity at the time, so we were able to use and develop that new style in the new environment.
+Commissioned by Yellowtail Conclusion, I worked on a new mortgage file for customers of De Hypotheker. The previous file was outdated and not responsive. A nice bonus: De Hypotheker was rolling out a new visual identity at the time, which we could use and develop further.
 
-### Process
-The goals of this project were to modernise the mortgage file and to guide the customer through the application process for a new mortgage. Together with a consultant and another UX designer from Yellowtail, we organised co-creation sessions in which stakeholders could think along about the design and we could present the prototypes.
+### A file that guides you
+Together with a consultant and a UX colleague from Yellowtail I organised co-creation sessions in which stakeholders helped shape the design and in which we presented prototypes.
+### My work:
+- Designing the steps of the application process, from preparing the meeting to completion
+- Designing the aftercare, such as current products
+- Designing a low-fidelity concept (interaction design)
+- Working it out into a high-fidelity prototype in the new brand style
+The goal: modernise the mortgage file and guide customers step by step through applying for a new mortgage.
 
-### UX design goals
-These were the main UX goals:
-### Goal 1: Improve the user experience
-- Offer ease of use
-- Clear steps in the process
-- Provide guidance at the right moments
-- Reduce content
-### Goal 2: Responsive design
-- Large buttons
-- Clear steps
-- Keep it simple
-### Goal 3: Easy access to an adviser
-- Be able to get in touch anytime, anywhere
+### UX goals
+- Better user experience: ease of use, clear steps, less content and guidance at the right moments
+- Responsive design: large buttons, clear steps and keeping it simple
+- Easy contact: reaching an adviser anytime and anywhere
 
-### The result
-For this concept we used De Hypotheker’s new brand identity. We started by designing a low-fidelity concept (interaction design). In one of the workshops we had the group of stakeholders think along about these concepts. We then developed the final concept into a high-fidelity prototype, to be built later and tested with the target group. An important requirement was that users had to be guided through the mortgage process with clear steps.
+### Approach & result
+- Gathering goals and customer needs in co-creation sessions
+- Creating low-fidelity concepts and reviewing them with stakeholders in a workshop
+- Working out the chosen concept into a high-fidelity prototype
+- Preparing for build and testing with the target audience
+The result: a responsive file in De Hypotheker’s new brand style that guides customers through the mortgage process in clear steps.
 
 
 ## RegioBank — Website optimisation
@@ -316,26 +342,25 @@ For this concept we used De Hypotheker’s new brand identity. We started by des
 URL: https://www.brampeulers.com/en/cases/regiobank/
 Role: UX/UI designer · Period: 2021 – 2022
 
-RegioBank calls itself the neighbourly bank and wants to be there for its customers. Because the bank wanted to reach a new target group, become commercially fitter and more service-oriented online, I was asked as a UX designer to refresh the look & feel of their current website. This meant redesigning components, creating a new visual style and developing new features. A great project I carried out while working for de Volksbank.
+RegioBank calls itself the neighbourly bank and wants to be there for its customers. The bank wanted to reach a new audience, become commercially stronger and more service-oriented online. My brief as a UX designer: refresh the website’s look & feel, redesign components, create a new visual style and develop new features. I carried out this project while working at de Volksbank.
 
-### Case
-RegioBank wants to become commercially fitter online by attracting more prospects and retaining visitors. It also wants to attract a new target group, ‘the new conservatives’ (financially fit people over 50 with an interest in the stock market), who should be inspired with relevant content across RegioBank’s channels. Finally, RegioBank wants to become more service-oriented online: helping visitors find relevant information quickly and offering a helping hand as soon as a visitor has questions.
-A big advantage was that we could build on the existing pages of RegioBank.nl. There was also plenty of data in Adobe Analytics for our analysis. The project was mainly about redesigning the current website, which made it a great challenge for me as a UX designer. Because we wanted to substantiate our choices, we organised a user test with RegioBank customers in which we tested a clickable demo of the redesign.
+### Commercially stronger and more service-oriented
+RegioBank wanted to attract more prospects online and keep visitors engaged. It also wanted to reach a new audience: financially fit people over 50 with an interest in investing, to be inspired with relevant content. And visitors had to find the right information faster and get help as soon as they have a question.
+We could build on the existing pages of RegioBank.nl, and plenty of data was available in Adobe Analytics for our analysis.
+The goal: a redesign that inspires, helps and demonstrably works for customers.
 
-### The process
-The project consisted of the following phases: the brainstorm phase, the design phase, user research and the handover to front-end. I was involved as a UX designer in every phase and could apply my knowledge and skills.
-### Brainstorm phase
-The brainstorm phase was mainly about gathering background knowledge, organising a target group analysis, setting KPIs and benchmarking inside and outside the market. In the creative meetings I had stakeholders actively think along and come up with ideas for the new platform.
-### Design phase
-In the design phase I made various sketches of the new web pages and had them reviewed by stakeholders and UX colleagues. After several feedback rounds, we chose to turn the designs into a clickable prototype in InVision to give as realistic a picture as possible during the user test.
-We designed various new pages, such as the homepage, life event pages, landing pages, service pages and article pages, which I designed for different devices (mobile, tablet and desktop). While designing, the project group mainly considered how to inspire users and help them find relevant information quickly. We gave components a new look & feel that later also made its way into the Volksbank design system.
-### User research
-During the user research I was involved as a UX designer in setting up the test (formulating objectives and questions) and taking notes during the customer interviews.
-### Handover to development
-In the final phase (the handover) my work consisted of presenting the designs, explaining the choices and handing the designs over to the development team (through reviews, refinements and sprints). Documenting the components and my design choices was also part of this phase.
+### Approach & collaboration
+As a UX designer I was involved in every phase, from brainstorm to handover to front-end.
+- Brainstorm phase: gathering background knowledge, audience analysis, setting KPIs and benchmarking inside and outside the market, with stakeholders actively contributing.
+- Design phase: sketches of the new pages, reviews with stakeholders and UX colleagues, then a clickable prototype in InVision. I designed the homepage, life event pages, landing pages, service pages and article pages for mobile, tablet and desktop.
+- User research: to back up our choices we tested the prototype with RegioBank customers. I helped set up the test, with goals and questions, and took notes during the interviews.
+- Handover to development: presenting designs, explaining choices and handing over to the development team through reviews, refinements and sprints, including component documentation.
 
-### Finally
-The RegioBank redesign is currently being built by the retail team and is not yet live. It was a challenging project for me, because I could apply my skills as a consultant, UX designer and visual designer.
+### Results & impact
+- A fresh, service-oriented website for existing and new audiences
+- Designs tested with real customers
+- Renewed components that also made it into the Volksbank design system
+The redesign was then built by the retail team. A challenging project in which I could combine my skills as a consultant, UX designer and visual designer.
 
 
 ## Van Gelder — E-commerce platform
@@ -343,18 +368,26 @@ The RegioBank redesign is currently being built by the retail team and is not ye
 URL: https://www.brampeulers.com/en/cases/vangelder/
 Role: UX designer · Period: 2017
 
-Welcome to the wonderful world of fruit and vegetables, I thought when I started this project. Van Gelder groente & fruit is a fresh produce supplier, mainly active in the hospitality sector. For more than 65 years, this family business has been all about delivering fresh potatoes, vegetables and fruit every day. I was involved as a UX designer in this project, in which I got to design a platform in a completely new world and with its own visual style.
+Welcome to the wonderful world of fruit and vegetables, I thought when I started this project. Van Gelder is a fresh produce supplier that has delivered fresh potatoes, vegetables and fruit for over 65 years, mainly to the hospitality sector. Through CloudSuite I designed a completely new e-commerce platform as a UX designer, with its own visual style.
 
-### Case
-Van Gelder asked CloudSuite to design an inspiration platform showing customer-specific information about range, delivery dates, availability and prices, without compromising performance. A platform where customers are inspired through attractive landing pages, blogs, videos and much more. That is something we took into account in the design. The distinctive footer, for example, looks inspiring. Another example is the blog pages with recipes that link to specific products. Before logging in no prices are shown, and after logging in they are, so that only their (hospitality) customers can order products.
+### Inspire and order
+Van Gelder asked for an inspiration platform where customers see their own range, delivery dates, availability and prices, without compromising performance. And where they are inspired with landing pages, blogs, videos and more.
+### My work:
+- Designing the homepage, product pages, order page and blog pages
+- Designing recipe blogs that link to specific products
+- Creating an inspiring, unique footer
+- Showing prices only after login, so only (hospitality) customers can order
+The goal: a web shop that makes ordering as easy as it is inspiring.
 
-### Process
-First of all, it was great to be invited to Van Gelder itself, to see with my own eyes how the wholesale business works and how the fruit and vegetables are distributed. After a number of creative sessions I then started as a UX designer on the most important pages, such as the homepage, product pages, order page and blog pages.
-In the final phase (the handover) my work consisted of presenting the designs, explaining the choices and handing the designs over to the development team (through reviews, refinements and sprints). Documenting the components and my design choices was also part of this phase.
+### Approach & collaboration
+- Visiting Van Gelder to see first-hand how the wholesale business works and how fruit and vegetables are distributed
+- Creative sessions to sharpen the wishes and ideas
+- Designing the platform’s key pages
+- Handover to the development team: presenting designs, explaining choices and guiding the build through reviews, refinements and sprints, including documentation
 
-### The result
-Creating a new e-commerce platform for Van Gelder was a challenging but also very enjoyable project for me, because the product had to be designed from scratch and the fruit and vegetable trade was a completely new world to me. For me it has truly become a success now that 98.4% of all orders go through the web shop.
-Feel free to take a look at www.vangeldernederland.nl.
+### Results & impact
+A challenging and really fun project: the platform had to be designed from scratch, in a world that was completely new to me. It became a real success: 98.4% of all orders now go through the web shop.
+Take a look at www.vangeldernederland.nl.
 
 
 ## Salut (VGZ) — App design
@@ -362,13 +395,22 @@ Feel free to take a look at www.vangeldernederland.nl.
 URL: https://www.brampeulers.com/en/cases/salut/
 Role: Visual designer · Period: 2020
 
-The health app Salut (part of VGZ) makes a user’s health measurable. The app connects data and feelings, letting users indicate how good they feel. I was brought in as a visual designer by Yellowtail Conclusion during the discovery phase of the project. Together with an interaction designer from Yellowtail and the Salut project group, I mainly contributed to the app’s visual style.
+The health app Salut, part of VGZ, makes health measurable by connecting data and feelings: users indicate how good they feel. Through Yellowtail Conclusion I worked as a visual designer in the discovery phase, together with an interaction designer and the Salut project group.
 
-### Process
-Salut asked me to create visual designs for the app, to be delivered later as a clickable prototype. In several workshops we thought with stakeholders about what the customer journey and the demo would look like.
+### An app that feels good
+Salut asked me to create the visual designs for the app, delivered as a clickable prototype. In workshops we thought with stakeholders about the customer journey and the demo.
+### My work:
+- Designing the app’s visual style, based on Salut’s brand identity
+- Working out several concepts, including the onboarding
+- Developing the winning concept into a high-fidelity prototype
+The goal: a visual style that makes health personal and positive.
 
-### The result
-For this concept I used the Salut brand identity. In one of the workshops we had the group of stakeholders vote for one of the concepts. We developed this winning concept into a high-fidelity prototype, to be built later and tested with the target group. The app is now available to download from the App Store and Google Play Store.
+### Approach & result
+- Workshops with stakeholders about the customer journey and the demo
+- Several visual concepts in Salut’s brand style
+- Stakeholders voted for the best concept in a workshop
+- The winning concept worked out into a high-fidelity prototype, ready to be built and tested
+The app is now available in the App Store and Google Play Store.
 
 
 ## Ockto — App design
@@ -376,22 +418,25 @@ For this concept I used the Salut brand identity. In one of the workshops we had
 URL: https://www.brampeulers.com/en/cases/ockto-app/
 Role: UX designer · Period: 2022
 
-With the Ockto app you retrieve personal data from government bodies (such as the Tax Administration or the UWV). You may need this data when applying for a mortgage, renting a home or leasing a car. The app makes sure this happens digitally and securely, so you can share your data with the right parties in no time. Ockto asked me to develop the app design for both iOS and Android in Figma and to link all components used to the design system (also in Figma).
+The Ockto app lets you retrieve personal data from government bodies such as the Tax Administration or the UWV, and share it quickly and securely with, for example, your mortgage adviser or landlord. Ockto asked me to design the app for iOS and Android in Figma and link every component to the design system.
 
-### Case
-The goal of this project was to make all Ockto designs accessible to developers, stakeholders and other designers, and to manage everything centrally in Figma. The benefits are that designers can develop the app further from one central place and that everyone has insight into the designs from any location. Another advantage of Figma is that prototypes can easily be built and shown to clients.
-In the Figma project we distinguished between the native app, iOS, Android, Ockto’s white-label apps and dark mode. All components are linked to the design library we also developed in Figma.
+### All designs in one place
+The aim was to make all of Ockto’s designs accessible to developers, stakeholders and other designers, and to manage everything centrally in Figma.
+### My work:
+- Designing the app for iOS and Android
+- Setting up a Figma project with the native app, iOS, Android, white label apps and dark mode
+- Linking every component to the design library in Figma
+- Building prototypes to show to customers
+The goal: one central place from which anyone, anywhere, can keep developing the app.
 
-### The result
-Thanks to designing the app in Figma, everyone at Ockto now has access to the designs, and it offers a number of other benefits:
-- easily switching between designs for light mode, dark mode, iOS, Android or white-label apps
-- consistency across all digital channels
-- adapting and creating designs faster
-- finding the right information faster
-- efficient alignment between designers, information analysts and developers.
+### Results & impact
+- Everyone at Ockto has access to the latest designs
+- Easy switching between light mode, dark mode, iOS, Android and white label apps
+- Consistency across all digital channels
+- Faster designing, adjusting and finding the right information
+- Efficient alignment between designers, information analysts and developers
 
-### Finally
-I’m very happy with the end result, in which we can continue developing both Android and iOS screens from one Figma project. The big advantage is that everything is transparent and developers are always up to date with the latest designs.
+I’m very happy with the result: from one Figma project we keep developing for both iOS and Android. Everything is transparent and developers always work with the latest designs.
 
 
 ## Article: From Figma to AI prototype: testing faster with real customers
